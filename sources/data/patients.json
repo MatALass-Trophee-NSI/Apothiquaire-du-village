@@ -1,0 +1,839 @@
+{
+  "patients": [
+    {
+      "id": "patient_01",
+      "nom": "Aminata",
+      "jour_apparition": 1,
+      "heure_arrivee": "matin",
+      "ordre": 1,
+      "age": 32,
+      "role": "Pêcheuse du village",
+      "type": "simple",
+      "symptomes": [
+        "digestion_difficile",
+        "fatigue"
+      ],
+      "maladie": "epuisement_fleuve",
+      "plantes_correctes": [
+        "Kinkéliba",
+        "Kola"
+      ],
+      "plante_principale": "Kinkéliba",
+      "plante_stabilisatrice": "Kola",
+      "dialogue_arrivee": "*Elle entre lentement, les épaules voûtées, et s'assoit avec un long soupir* La nuit me parle à travers le fleuve… mais depuis la grande saison de pêche, son chant m'épuise au lieu de me porter. Je voulais pas venir déranger, mais mes jambes m'ont amenée jusqu'ici toutes seules.",
+      "dialogue_questions": {
+        "depuis_quand": "*Elle ferme les yeux un instant, comme pour rassembler ses souvenirs* Depuis deux, peut-être trois lunes. Au début je croyais que c'était juste la fatigue de l'effort. Mais maintenant, même après une nuit entière à dormir, mes bras sont lourds comme des pierres en me levant. Et mon ventre… il ne supporte plus rien. Je mange un peu de riz et il se gonfle, il grogne, comme s'il refusait de travailler. Des fois j'ai des crampes qui me forcent à poser les rames et m'asseoir au fond de la pirogue.",
+        "peur": "*Elle regarde ses paumes, calleuses et usées, sans les quitter des yeux* J'ai peur de ne plus tenir jusqu'aux bons fonds de pêche. Les autres jours, mes forces me lâchent bien avant le coucher du soleil. Je rentre avec presque rien dans le filet. Ma famille mange peu en ce moment à cause de moi.",
+        "travail": "*Elle serre les bords de son pagne entre ses doigts* Je pêche seule depuis que mon mari est parti en ville. Avant, je sortais la pirogue dès l'aube et je rentrais chargée. Maintenant je dois m'arrêter à mi-chemin tellement mes bras lâchent. Le fleuve n'a pas changé - c'est moi qui ai changé.",
+        "alimentation": "*Elle secoue la tête doucement* Je mange peu. Ce que je pêche, je le vends pour nourrir mes enfants. Moi je grignote ce qui reste. Mais même ça, mon ventre le supporte mal - ça ballonne, ça gargouille, ça fait mal après."
+      },
+      "dialogue_gueri": "*Elle se lève doucement, étire les bras au-dessus de sa tête et sourit pour la première fois* Je sens mes forces revenir, comme le courant du fleuve après la saison des pluies. Mon ventre est calme, et ce matin j'ai ramé jusqu'au grand banc de sable sans m'arrêter une seule fois. Merci, apothicaire.",
+      "dialogue_echec": "*Elle se lève péniblement, les yeux tristes* La fatigue reste accrochée à mes bras comme la vase au fond de l'eau. Mon ventre fait encore des siennes. Je reviendrai peut-être quand j'aurai plus de forces pour marcher jusqu'ici.",
+      "paiement": 25,
+      "grossesse": false,
+      "enfant": true
+    },
+    {
+      "id": "patient_sali",
+      "nom": "Sali",
+      "jour_apparition": 1,
+      "heure_arrivee": "matin",
+      "ordre": 2,
+      "age": 26,
+      "role": "Jeune femme enceinte",
+      "type": "simple",
+      "symptomes": [
+        "retention_eau"
+      ],
+      "maladie": "oedeme_grossesse",
+      "plantes_correctes": [
+        "Bisap",
+        "Citronnelle"
+      ],
+      "plante_principale": "Bisap",
+      "plante_stabilisatrice": "Citronnelle",
+      "dialogue_arrivee": "*Elle entre en marchant lentement, les mains dans le bas du dos, les chevilles visiblement gonflées sous le tissu de sa robe* Bonjour… mon mari voulait venir à ma place mais je préfère toujours expliquer moi-même ce que je ressens. *elle s'assoit avec précaution*",
+      "dialogue_questions": {
+        "depuis_quand": "*Elle soulève légèrement le bas de sa robe pour montrer ses chevilles - gonflées, tendues* Depuis deux semaines à peu près. Je suis enceinte de cinq mois - au début tout allait bien. Mais maintenant mes jambes gonflent tellement le soir que je dois les surélever sur un tabouret pour pouvoir dormir. Et mon ventre ballonne après chaque repas, même si je mange très peu. Le matin ça se calme un peu, puis ça recommence.",
+        "peur": "*Elle pose une main douce sur le ventre* J'ai surtout peur pour lui. Moi je peux supporter la gêne. Mais est-ce que ces gonflements, cette lourdeur dans les jambes… est-ce que ça peut nuire à l'enfant ? Mon premier enfant est né sans problème. Là c'est différent.",
+        "travail": "*Elle sourit légèrement, un peu épuisée* Je cousais des pagnes jusqu'à il y a peu. Mais maintenant je dois m'asseoir après cinq minutes debout, tellement mes pieds gonflent et tirent. Et j'ai encore tant à préparer avant l'arrivée du bébé.",
+        "alimentation": "*Elle plisse le nez* J'essaie de manger léger mais même les aliments simples me laissent une sensation de lourdeur, une pression ici *elle montre sous les côtes*. Comme si tout restait coincé là sans bouger."
+      },
+      "dialogue_gueri": "*Elle regarde ses chevilles avec surprise, les tourne doucement* Les gonflements ont vraiment diminué. J'ai dormi couchée normalement cette nuit sans mettre les jambes en l'air. *elle sourit doucement, la main sur le ventre* L'enfant bouge bien. Merci.",
+      "dialogue_echec": "*Elle se lève avec effort, les jambes encore lourdes* Ça n'a pas beaucoup changé… Je vais continuer à me reposer et surélever les jambes. Merci quand même.",
+      "paiement": 15,
+      "grossesse": true,
+      "enfant": false
+    },
+    {
+      "id": "patient_02",
+      "nom": "Kofi",
+      "jour_apparition": 1,
+      "heure_arrivee": "apres-midi",
+      "ordre": 3,
+      "age": 40,
+      "role": "Chef du village",
+      "type": "simple",
+      "symptomes": [
+        "hypertension"
+      ],
+      "maladie": "pression_sociale",
+      "plantes_correctes": [
+        "Anacardier",
+        "Pervenche de Madagascar"
+      ],
+      "plante_principale": "Anacardier",
+      "plante_stabilisatrice": "Pervenche de Madagascar",
+      "dialogue_arrivee": "*Il entre en se tenant les tempes à deux mains, les traits tirés, les yeux légèrement rouges* Pardon si je parle lentement… ma tête cogne depuis ce matin. Une douleur sourde, là, derrière les yeux et dans la nuque. Ça empire quand je bouge trop vite.",
+      "dialogue_questions": {
+        "travail": "*Il s'assoit lourdement et masse sa nuque du bout des doigts* Je porte les choix du village. Chaque dispute, chaque problème arrive jusqu'à moi. Je dors peu - quand je me couche, mon esprit tourne et retourne les décisions à prendre. Je me réveille en sursaut avec la tête qui bat si fort que je dois rester immobile dans le noir plusieurs minutes avant de pouvoir bouger.",
+        "peur": "*Il baisse la voix, les yeux dans le vide* Mon cœur bat fort la nuit, d'une façon qui me fait peur. Ce n'est pas comme après l'effort - c'est irrégulier, saccadé, comme un tam-tam qui a perdu son rythme. J'ai vu mon père mourir ainsi. *il marque une pause* Je ne veux pas finir comme lui.",
+        "douleur": "*Il appuie doucement ses index sur ses tempes* Des élancements derrière les yeux, comme si ma tête allait éclater. Et cette nuque, elle est raide comme du bois sec depuis plusieurs semaines. Hier soir, en me levant trop vite, j'ai eu un étourdissement si violent que j'ai dû me rattraper au mur.",
+        "depuis_quand": "*Il soupire longuement* Depuis que je suis devenu chef. Au début je tenais le coup. Mais cette année les récoltes ont été mauvaises, deux familles se disputent des terres, les jeunes parlent de partir à la ville… Les responsabilités ne me laissent aucun répit."
+      },
+      "dialogue_gueri": "*Il respire profondément, les épaules relâchées pour la première fois, les yeux moins rouges* Je retrouve un esprit plus clair. La pression dans ma tête s'est allégée, comme si on avait desserré quelque chose. Cette nuit j'ai dormi d'un seul tenant. Le village a besoin d'un chef qui pense droit - merci de m'avoir rendu ça.",
+      "dialogue_echec": "*Il se lève avec précaution, une main posée sur la tempe* Ça cogne encore. Je vais essayer de dormir davantage… mais avec les soucis du village, c'est plus facile à dire qu'à faire.",
+      "paiement": 40,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "renaud_visite_1",
+      "nom": "Docteur Renaud",
+      "jour_apparition": 1,
+      "heure_arrivee": "apres-midi",
+      "ordre": 4,
+      "age": 48,
+      "role": "Médecin français",
+      "type": "pnj_recurrent",
+      "pnj_id": "renaud",
+      "visite_numero": 1,
+      "theme_histoire": "De la méfiance à l'humilité",
+      "symptomes": [
+        "constipation"
+      ],
+      "maladie": "trouble_digestif_voyage",
+      "plantes_correctes": [
+        "Tamarin",
+        "Basilic"
+      ],
+      "plante_principale": "Tamarin",
+      "plante_stabilisatrice": "Basilic",
+      "dialogue_arrivee": "*Un homme blanc entre, vêtu soigneusement mais visiblement inconfortable d'être là. Il regarde autour de lui avec une curiosité mêlée de réserve, puis s'assoit en rajustant ses manches* Bonjour. Je suis le Docteur Renaud. Je suis arrivé dans votre village il y a trois semaines pour étudier les pratiques médicinales locales. *il tousse* J'ai un problème de santé que mes propres médicaments n'arrivent pas à résoudre. Mes réserves sont épuisées. Les circonstances m'obligent à… explorer d'autres options.",
+      "dialogue_questions": {
+        "depuis_quand": "*Il parle avec la précision d'un homme habitué aux consultations* Depuis huit jours. Mon transit intestinal est inexistant. J'ai changé d'alimentation depuis mon arrivée ici - beaucoup plus de féculents, moins de légumes verts qu'à mon habitude. C'est probablement une réaction d'adaptation. Je bois suffisamment. Pourtant rien ne fonctionne.",
+        "symptomes": "*Il croise les bras légèrement, comme si parler de ça le contrarie* Mon ventre est gonflé, dur. Des crampes par intermittence. Des gaz. *il dit ce dernier mot en baissant un peu la voix* C'est inconfortable et ça nuit à ma concentration. Je dois rédiger des observations pour mes collègues à Paris. Je ne peux pas travailler dans cet état.",
+        "peur": "*Il marque une pause, puis admet à contrecœur* Huit jours, cliniquement parlant, c'est préoccupant. Je n'ai pas accès à une pharmacie convenable à moins de plusieurs jours de route. *il regarde ses mains brièvement* Je dois admettre que je suis dans une situation délicate.",
+        "travail": "*Il sort instinctivement son carnet de notes, puis hésite à l'ouvrir* Je documente les pratiques de soin locales. Je pensais observer. Je ne m'attendais pas à… participer de cette façon. *un sourire gêné, le premier*"
+      },
+      "dialogue_gueri": "*Il se lève, bouche légèrement pincée dans ce qui ressemble à retenir un sourire* Ça a fonctionné. Je dois admettre que c'est… efficace. *il sort son carnet et note quelque chose* Le Tamarin. Propriétés laxatives puissantes. *il referme le carnet* Scientifiquement intéressant. Merci.",
+      "dialogue_echec": "*Il se lève, raide* Je vais continuer à m'hydrater et modifier mon alimentation. Merci pour la tentative.",
+      "paiement": 30,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "gilbert_visite_1",
+      "nom": "Gilbert",
+      "jour_apparition": 1,
+      "heure_arrivee": "apres-midi",
+      "ordre": 5,
+      "age": 45,
+      "role": "Professeur du village",
+      "type": "pnj_recurrent",
+      "pnj_id": "gilbert",
+      "visite_numero": 1,
+      "theme_histoire": "Paranoïa et humilité",
+      "symptomes": [
+        "diarrhees"
+      ],
+      "maladie": "infection_digestive_legere",
+      "plantes_correctes": [
+        "Manguier",
+        "Acacia"
+      ],
+      "plante_principale": "Manguier",
+      "plante_stabilisatrice": "Acacia",
+      "dialogue_arrivee": "*Il entre d'un pas vif, les sourcils froncés, l'air offusqué malgré une visible fatigue. Il s'assoit brusquement et pose ses deux mains à plat sur la table* Je dois vous parler d'une affaire grave. Très grave. *il baisse la voix* On a cherché à m'éliminer.",
+      "dialogue_questions": {
+        "symptomes": "*Il se lève à demi, indigné, puis se rassoit précipitamment - visiblement, se lever trop vite n'est pas une bonne idée en ce moment* Depuis hier soir ! Des crampes violentes, des allers-retours… humiliants. *il chuchote* Cinq fois cette nuit. Cinq ! Un homme de mon rang ! Et tout ça a commencé après que ce petit Moussa m'a apporté un plat. Il souriait trop en me le tendant, je l'ai tout de suite remarqué. Un sourire suspect.",
+        "depuis_quand": "*Il croise les bras, catégorique* Hier soir, précisément après le repas. La coïncidence est trop parfaite pour en être une. Mon ventre se tord par vagues, je n'arrive plus à rien avaler sans que ça reparte aussitôt. J'ai les jambes molles, la bouche sèche… *il tapote la table* les symptômes classiques d'un empoisonnement, j'en suis certain.",
+        "peur": "*Il baisse la voix encore, regardant derrière lui* J'ai eu trois élèves recalés ce trimestre. Trois ! Dont Moussa. Ces jeunes n'acceptent plus l'autorité, vous savez. *puis, d'une voix plus petite* Et aussi… j'ai un peu peur que ça empire. Mon ventre gronde très fort en ce moment et j'ai une leçon à donner demain matin.",
+        "travail": "*Il se redresse fièrement malgré tout* Je suis le seul professeur lettré de ce village. Mes élèves ont besoin de moi. *pause* Enfin, la plupart. Pas Moussa."
+      },
+      "dialogue_gueri": "*Il se lève avec une dignité retrouvée, remonte son boubou* Bien. Comme je le disais, mon corps a résisté à l'attentat grâce à ma robustesse naturelle - et à votre aide, je l'admets. *il pointe le doigt* Mais l'affaire Moussa n'est pas close.",
+      "dialogue_echec": "*Il se lève avec précaution, grimaçant* Bon… je reviendrai. *Il sort à pas très serrés, l'air concentré*",
+      "paiement": 20,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "amara_visite_1",
+      "nom": "Amara",
+      "jour_apparition": 2,
+      "heure_arrivee": "matin",
+      "ordre": 6,
+      "age": 32,
+      "role": "Tisserande",
+      "type": "pnj_recurrent",
+      "pnj_id": "amara",
+      "visite_numero": 1,
+      "theme_histoire": "Deuil et renaissance",
+      "symptomes": [
+        "douleurs_articulaires"
+      ],
+      "maladie": "surmenage_physique",
+      "plantes_correctes": [
+        "Karité",
+        "Henné"
+      ],
+      "plante_principale": "Karité",
+      "plante_stabilisatrice": "Henné",
+      "dialogue_arrivee": "*Elle entre, les yeux légèrement gonflés, les épaules rentrées. Elle hésite sur le pas de la porte avant d'avancer* Bonjour… Je tisse du matin au soir depuis que… *elle s'arrête, avale sa salive* depuis que mon mari est parti. Mes mains et mon dos me font souffrir, et je sais pas si c'est le travail ou autre chose.",
+      "dialogue_questions": {
+        "depuis_quand": "*Elle regarde ses mains sur ses genoux* Depuis qu'il est mort, il y a six lunes. Je dois subvenir seule aux besoins de mes trois enfants. J'ai doublé les heures de tissage. Le matin, mes doigts sont raides, gonflés - je dois les fléchir longuement avant de pouvoir saisir les fils. Et mon dos… il brûle dès que je me penche sur le métier, et ne s'arrête plus.",
+        "douleur": "*Elle se redresse légèrement, grimace* Mes doigts sont tellement raides le matin que je renverse parfois ma calebasse en essayant de la saisir. Et dans le bas du dos, une brûlure constante qui irradie dans les hanches quand je reste assise trop longtemps. La nuit, les élancements me réveillent - je me retourne, je cherche une position, je n'en trouve pas.",
+        "travail": "*Elle parle avec une lassitude profonde* Je tisse des pagnes pour le marché. C'est tout ce que je sais faire. Je ne peux pas m'arrêter - si je n'ai pas de revenus, mes enfants ne mangent pas.",
+        "enfants": "*Sa voix se fissure légèrement* Ils me demandent où est leur père. *silence* Je cherche les mots chaque soir, et chaque soir je n'en trouve pas."
+      },
+      "dialogue_gueri": "*Elle se lève plus droite qu'en arrivant, touche son dos avec surprise* Merci… Mon dos va déjà mieux. Je vais pouvoir continuer à travailler pour eux. *Elle hésite puis ajoute doucement* C'est la première chose qui s'améliore depuis longtemps.",
+      "dialogue_echec": "*Elle se lève lentement, une main dans le bas du dos* Cela n'a pas aidé… Mon dos me fait toujours aussi mal. Je vais devoir ralentir, mais je ne sais pas comment.",
+      "paiement": 10,
+      "grossesse": false,
+      "enfant": true
+    },
+    {
+      "id": "patient_nafi",
+      "nom": "Kadiatou",
+      "nom_patient_reel": "Nafi",
+      "jour_apparition": 2,
+      "heure_arrivee": "matin",
+      "ordre": 7,
+      "age": 28,
+      "role": "Mère venue pour sa fille",
+      "type": "simple",
+      "symptomes": [
+        "fievre"
+      ],
+      "maladie": "fievre_enfant",
+      "plantes_correctes": [
+        "Neem",
+        "Gingembre"
+      ],
+      "plante_principale": "Neem",
+      "plante_stabilisatrice": "Gingembre",
+      "dialogue_arrivee": "*Une femme entre en tenant par la main une petite fille de huit ans aux yeux mi-clos, le teint terne, qui s'accroche à sa mère. La femme parle pour les deux* C'est ma Nafi. Elle a chaud depuis avant-hier. Elle ne mange plus, elle dort tout le temps. *la petite fille murmure* Maman j'ai mal à la tête.",
+      "dialogue_questions": {
+        "depuis_quand": "*La mère répond, l'œil rivé sur sa fille* Avant-hier matin. Elle s'est réveillée brûlante. J'ai mis des feuilles fraîches sur son front mais ça n'a pas suffi. Elle a vomi une fois hier soir, de la bile. *Nafi, d'une petite voix* J'ai froid maman. *La mère la serre contre elle* Elle dit qu'elle a froid alors qu'elle brûle sous ma main.",
+        "symptomes": "*La mère soulève doucement la natte de sa fille* Regarde ses yeux - elle dit que la lumière lui fait mal. Elle a refusé de manger depuis hier matin. Des fois elle tremble, même là où il fait chaud. *elle pose la main sur le front de Nafi* Touche toi-même comme elle est chaude. Je n'ai jamais senti une fièvre aussi forte sur elle.",
+        "peur": "*Sa voix se durcit pour cacher l'inquiétude* Elle n'est jamais malade longtemps d'habitude. Mais là ça fait deux jours et ça ne baisse pas. *plus bas* Mon frère avait les mêmes symptômes il y a trois saisons. Il est resté malade longtemps. Je veux pas que ça arrive à ma Nafi.",
+        "alimentation": "*Elle secoue la tête* Elle n'a bu que quelques gorgées d'eau hier. Je la force doucement mais elle recrache souvent. *Nafi ferme les yeux, s'endort presque sur la chaise*"
+      },
+      "dialogue_gueri": "*Nafi lève les yeux, légèrement plus vifs* J'ai moins chaud… *La mère serre sa fille contre elle, les yeux brillants de soulagement* Elle a mangé du riz ce matin pour la première fois depuis deux jours. Elle a dormi toute la nuit sans trembler. Merci guérisseur.",
+      "dialogue_echec": "*Nafi reste apathique, la mère contractée d'inquiétude* Elle a encore chaud. Je vais rentrer la coucher et continuer à veiller sur elle. *elle soulève sa fille dans les bras et sort*",
+      "paiement": 10,
+      "grossesse": false,
+      "enfant": true
+    },
+    {
+      "id": "patient_03",
+      "nom": "Yao",
+      "jour_apparition": 2,
+      "heure_arrivee": "apres-midi",
+      "ordre": 8,
+      "age": 16,
+      "role": "Apprenti forgeron",
+      "type": "simple",
+      "symptomes": [
+        "digestion_difficile"
+      ],
+      "maladie": "trouble_digestif_leger",
+      "plantes_correctes": [
+        "Piment",
+        "Baobab"
+      ],
+      "plante_principale": "Piment",
+      "plante_stabilisatrice": "Baobab",
+      "dialogue_arrivee": "*Il entre en se tenant le bas du ventre, l'air gêné de déranger* Bonsoir… c'est mon ventre. *il montre l'estomac du doigt* Là, juste en dessous. Ça brûle après les repas. C'est pas grave, mais ça dure depuis une semaine et j'arrive plus à me concentrer sur le travail.",
+      "dialogue_questions": {
+        "symptomes": "*Il grimace légèrement en s'installant* Ça commence environ une heure après avoir mangé. Une brûlure qui remonte ici *il touche sa gorge* et puis mon ventre se gonfle comme une gourde trop pleine. Des fois je rote, ça soulage un peu sur le moment, mais la brûlure revient. C'est pire quand je mange vite - et je mange souvent vite parce que le maître n'aime pas qu'on s'attarde à la pause. Hier soir j'ai eu des crampes qui m'ont réveillé au milieu de la nuit, j'ai dû me plier en deux pour que ça passe.",
+        "peur": "*Il baisse la tête, un peu honteux* Je veux pas que le maître pense que je suis fragile. Si je me plains, il confiera les travaux importants à un autre apprenti. Mais là… vraiment, je peux plus ignorer ça chaque jour.",
+        "travail": "*Il se redresse légèrement, fier malgré la gêne* J'apprends à forger les outils. C'est dur, il faut être endurant. Mais à la forge, on sent tout - et en ce moment je sens surtout mon ventre qui brûle.",
+        "alimentation": "*Il hausse les épaules avec résignation* Je mange vite pendant la pause. Le maître dit que les apprentis paresseux ne mangent pas. Alors j'avale tout en quelques minutes et je retourne travailler."
+      },
+      "dialogue_gueri": "*Il se lève d'un bond, les yeux brillants* Mon ventre est apaisé ! Ce matin j'ai mangé normalement et rien - aucune brûlure, aucun gonflement ! Je me sens léger. Je vais pouvoir travailler correctement maintenant, merci !",
+      "dialogue_echec": "*Il se lève lentement, la main toujours sur l'estomac* La brûlure revient dès que je mange… Je vais essayer de manger plus doucement comme vous avez dit. Merci quand même.",
+      "paiement": 5,
+      "grossesse": false,
+      "enfant": true
+    },
+    {
+      "id": "patient_demba",
+      "nom": "Demba",
+      "jour_apparition": 2,
+      "heure_arrivee": "apres-midi",
+      "ordre": 9,
+      "age": 55,
+      "role": "Ancien guerrier, gardien du village",
+      "type": "simple",
+      "symptomes": [
+        "fievre",
+        "paludisme"
+      ],
+      "maladie": "paludisme",
+      "plantes_correctes": [
+        "Neem",
+        "Gingembre"
+      ],
+      "plante_principale": "Neem",
+      "plante_stabilisatrice": "Gingembre",
+      "dialogue_arrivee": "*Il entre, massif mais visiblement affaibli. Il refuse d'un geste la main tendue pour l'aider et s'assoit seul, dignement* Je ne viens pas souvent ici. Mais la fièvre est revenue et cette fois elle ne part pas seule.",
+      "dialogue_questions": {
+        "depuis_quand": "*Il parle posément, comme quelqu'un qui mesure chaque mot* Depuis cinq jours. J'ai connu des fièvres par le passé - après les longues marches en saison des pluies, après les veilles de garde. Elles finissaient toujours par partir. Celle-là revient chaque soir comme une vieille ennemie que je croyais avoir chassée. Je transpire la nuit tellement que ma natte est trempée au matin. Le jour elle se calme juste assez pour me faire croire que c'est fini.",
+        "symptomes": "*Il pose une grande main sur son crâne* Les maux de tête commencent l'après-midi. Puis viennent les frissons - même le corps brûlant, je claque des dents sous mes couvertures. Hier j'ai eu des douleurs dans les membres tellement intenses que je ne pouvais plus serrer le poing. *il serre lentement le poing pour montrer* Comme maintenant. Difficilement.",
+        "peur": "*Il regarde au loin un moment* Je ne parle pas de peur. Mais j'ai des obligations envers ce village. Tant que je suis debout, j'assure leur sécurité la nuit. Si je reste couché encore dix jours, personne ne surveille les abords. *pause* C'est tout.",
+        "travail": "*Il redresse légèrement les épaules* Je garde le village depuis vingt-cinq ans. Je connais chaque bruit de la nuit, chaque ombre qui ne devrait pas bouger. Cette fièvre m'a cloué chez moi. C'est inacceptable."
+      },
+      "dialogue_gueri": "*Il se lève, teste la résistance de ses jambes, pose les pieds à terre avec soin* La fièvre est partie cette nuit. Les douleurs dans les membres aussi. *Il hoche la tête une seule fois, simplement* C'est bien. Je reprends ma garde ce soir.",
+      "dialogue_echec": "*Il se lève lentement, la mâchoire serrée* Je vais continuer à tenir. J'ai traversé pire que ça.",
+      "paiement": 20,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "gilbert_visite_2",
+      "nom": "Gilbert",
+      "jour_apparition": 2,
+      "heure_arrivee": "apres-midi",
+      "ordre": 10,
+      "age": 45,
+      "role": "Professeur du village",
+      "type": "pnj_recurrent",
+      "pnj_id": "gilbert",
+      "visite_numero": 2,
+      "visite_precedente_requise": "gilbert_visite_1",
+      "theme_histoire": "Paranoïa et humilité",
+      "symptomes": [
+        "hypertension"
+      ],
+      "maladie": "pression_sociale",
+      "plantes_correctes": [
+        "Anacardier",
+        "Pervenche de Madagascar"
+      ],
+      "plante_principale": "Anacardier",
+      "plante_stabilisatrice": "Pervenche de Madagascar",
+      "dialogue_arrivee": "*Il entre encore plus agité que la première fois, le teint rougeaud, les tempes qui pulsent visiblement. Il s'assoit sans même saluer* Ça s'est aggravé. Pas le ventre - le ventre va mieux. Non, maintenant c'est la tête. Et je sais pourquoi. *il pose son index sur la tempe* Le complot a évolué.",
+      "dialogue_questions": {
+        "depuis_quand": "*Il masse sa nuque d'une main, l'autre gesticulant* Depuis que j'ai convoqué Moussa devant les parents pour expliquer son geste. Il a nié ! Évidemment ! Et les parents l'ont cru ! Depuis ce jour-là j'ai une pression derrière les yeux qui ne part plus. Une douleur sourde, permanente. *il appuie maladroitement trop fort sur sa tempe et grimace* Voilà, comme ça. Permanente.",
+        "peur": "*Il baisse la voix, presque dramatique* La nuit mon cœur s'emballe. Des battements forts, irréguliers, comme si quelque chose cherchait à sortir de ma poitrine. Je me réveille trempé, la nuque raide comme une planche. Hier j'ai failli tomber en me levant tellement j'avais la tête qui tourne.",
+        "douleur": "*Il se frotte les tempes des deux mains* La douleur part de la nuque et monte jusqu'au front. Parfois derrière les yeux aussi, comme une pression de l'intérieur. Et quand un élève fait du bruit en classe… *il ferme les yeux* c'est insupportable. J'ai dû arrêter la leçon trois fois cette semaine.",
+        "travail": "*Il s'agite sur son siège* Je ne peux pas me permettre d'être malade ! J'ai un programme à tenir ! Les examens approchent ! Et pendant ce temps, Moussa arrive en cours avec le sourire de celui qui a gagné…"
+      },
+      "dialogue_gueri": "*Il respire lentement, les épaules moins crispées. Il regarde le plafond un moment* La pression diminue, oui. *plus doucement* J'admets que… l'affaire m'a peut-être un peu… affecté. Peut-être. *il se lève, reprend son ton habituel* Mais Moussa reste suspect.",
+      "dialogue_echec": "*Il se lève avec précaution, une main sur la tempe* Je survivrai. J'ai survécu à vingt ans d'élèves ingrats, je peux survivre à ça.",
+      "paiement": 35,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "patient_04",
+      "nom": "Binta",
+      "jour_apparition": 3,
+      "heure_arrivee": "matin",
+      "ordre": 11,
+      "age": 58,
+      "role": "Agricultrice",
+      "type": "simple",
+      "symptomes": [
+        "douleurs_articulaires",
+        "rhumatismes"
+      ],
+      "maladie": "rhumatisme",
+      "plantes_correctes": [
+        "Karité",
+        "Henné"
+      ],
+      "plante_principale": "Karité",
+      "plante_stabilisatrice": "Henné",
+      "dialogue_arrivee": "*Elle entre à petits pas prudents, les doigts légèrement courbés, et s'assoit avec un « aïe » étouffé* Mes mains ont travaillé la terre toute ma vie. La houe, les semences, la récolte… mais depuis quelques saisons, elles me font payer tout ça.",
+      "dialogue_questions": {
+        "travail": "*Elle tend ses mains vers vous - les articulations sont gonflées, les jointures rouges et légèrement déformées* J'ai cultivé le mil et le sorgho depuis l'enfance. Cinquante ans dans les champs. Je tiens encore la houe, mais au bout d'une heure mes poignets me brûlent et mes doigts se raidissent. L'autre jour, j'ai lâché un panier plein parce que mes mains n'ont plus obéi. *elle secoue la tête doucement* Après toutes ces années, c'est la honte.",
+        "douleur": "*Elle plie lentement les doigts, grimaçant à mi-chemin avant de s'arrêter* Le matin c'est le pire. Je me réveille et mes mains sont comme du bois gelé - je dois les frotter longuement, parfois les tremper dans l'eau tiède, avant de pouvoir saisir quoi que ce soit. La douleur remonte parfois jusqu'aux épaules. La nuit elle me réveille avec des élancements. Et quand l'air frais arrive avant l'aube… le froid s'installe dans les os et ne repart plus.",
+        "peur": "*Elle regarde ses mains avec une inquiétude silencieuse* Si je ne peux plus travailler, qui nourrira ma famille ? Je suis l'aînée. C'est moi qui tiens tout. Je peux pas me permettre de m'arrêter.",
+        "depuis_quand": "*Elle soupire* La douleur est venue progressivement. D'abord un doigt, puis deux, puis toute la main. Cette année c'est devenu insupportable. Certains matins je reste assise sur ma natte à attendre que ça passe assez pour que je puisse me lever."
+      },
+      "dialogue_gueri": "*Elle ouvre et ferme les mains plusieurs fois, les yeux écarquillés de surprise* Mes articulations sont plus souples ! Ce matin je me suis levée et j'ai pu saisir ma calebasse sans grimacer. Mes doigts se plient vraiment. C'est la première fois depuis longtemps.",
+      "dialogue_echec": "*Elle regarde ses mains gonflées avec résignation* La douleur reste accrochée, comme la boue sur les racines après la pluie. Je continuerai à travailler quand même. J'ai toujours fait ainsi.",
+      "paiement": 15,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "patient_oumar",
+      "nom": "Oumar",
+      "jour_apparition": 3,
+      "heure_arrivee": "matin",
+      "ordre": 12,
+      "age": 38,
+      "role": "Commerçant itinérant",
+      "type": "simple",
+      "symptomes": [
+        "jaunisse"
+      ],
+      "maladie": "trouble_hepatique",
+      "plantes_correctes": [
+        "Papayer",
+        "Dartrier"
+      ],
+      "plante_principale": "Papayer",
+      "plante_stabilisatrice": "Dartrier",
+      "dialogue_arrivee": "*Il entre, pose un grand sac de voyage par terre et s'assoit lourdement. La première chose qu'on remarque, c'est le blanc de ses yeux - légèrement jauni. Il souffle fort* Je viens de la route du nord. Trois semaines de voyage. Ma peau a changé de couleur en chemin - au début je pensais que c'était la poussière et le soleil.",
+      "dialogue_questions": {
+        "depuis_quand": "*Il tire sur sa manche pour montrer l'avant-bras - la peau a une teinte légèrement jaune* Deux semaines peut-être. Mais les yeux, ça fait dix jours. Au départ je croyais que c'était la fatigue du voyage. Puis une femme au marché de Konna m'a dit de regarder mes yeux dans un bol d'eau. Je les ai regardés. J'ai compris que c'était autre chose.",
+        "symptomes": "*Il pose les mains sur son côté droit* Ici, une douleur sourde. Pas constante, mais quand je mange trop ou que je porte des sacs lourds, ça tire et ça brûle. Mes urines sont foncées depuis une semaine - presque orangées le matin. Et je suis fatigué d'une façon bizarre, une fatigue qui ne part pas même quand je dors. Comme si mon corps dépensait de l'énergie à l'intérieur sans que je le sache.",
+        "peur": "*Il baisse la voix* Un commerçant de mon village est mort avec les mêmes symptômes il y a deux saisons. On n'a jamais su exactement ce qu'il avait. *pause* Je veux pas finir comme lui. J'ai une femme, des enfants qui m'attendent.",
+        "travail": "*Il tapote son sac* Le commerce c'est ma vie. Je fais la route entre ici et les marchés du nord depuis quinze ans. Si je suis malade trop longtemps, je perds mes clients, mes contrats. Mais là je peux plus porter les ballots sans que le côté droit me tire fort."
+      },
+      "dialogue_gueri": "*Il regarde ses yeux dans le reflet poli de sa gourde en cuir* La teinte jaune diminue. Et la douleur dans le côté aussi - je peux à nouveau soulever sans grimace. Je vais pouvoir reprendre la route. Merci.",
+      "dialogue_echec": "*Il se lève péniblement, reprend son sac avec précaution* Je vais rester ici quelques jours de plus avant de repartir. Je trouverai un autre remède sur la route.",
+      "paiement": 25,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "renaud_visite_2",
+      "nom": "Docteur Renaud",
+      "jour_apparition": 3,
+      "heure_arrivee": "apres-midi",
+      "ordre": 13,
+      "age": 48,
+      "role": "Médecin français",
+      "type": "pnj_recurrent",
+      "pnj_id": "renaud",
+      "visite_numero": 2,
+      "visite_precedente_requise": "renaud_visite_1",
+      "theme_histoire": "De la méfiance à l'humilité",
+      "symptomes": [
+        "fievre",
+        "paludisme"
+      ],
+      "maladie": "paludisme",
+      "plantes_correctes": [
+        "Neem",
+        "Gingembre"
+      ],
+      "plante_principale": "Neem",
+      "plante_stabilisatrice": "Gingembre",
+      "dialogue_arrivee": "*Il entre différemment - moins de réserve, légèrement hébété. Il n'a pas son carnet de notes habituel. Il s'assoit sans préambule* Je reviens. Cette fois c'est plus grave. *il n'ajoute pas sa politesse habituelle*",
+      "dialogue_questions": {
+        "depuis_quand": "*Il parle plus vite qu'à l'habitude, les mains posées à plat sur ses genoux* Depuis trois jours. Frissons le soir, fièvre la nuit - je l'ai mesurée : 39,2 degrés hier soir. Des maux de tête violents, frontaux. Des douleurs dans les membres. *il fronce les sourcils* Les symptômes correspondent à… je pense que c'est le paludisme. J'aurais dû prendre ma prophylaxie plus sérieusement.",
+        "symptomes": "*Il reste clinique mais sa voix trahit de l'inquiétude* La fièvre revient chaque soir à la même heure, comme une horloge. Le matin elle se calme. Les frissons sont intenses - je me couvre de tout ce que j'ai alors qu'il fait chaud. Et ce matin j'ai remarqué que mes yeux et ma peau avaient légèrement jauni. *il tente de rester composé* Ce n'est pas bon signe cliniquement.",
+        "peur": "*Il regarde ses mains un moment avant de parler* Je suis médecin. Je sais exactement ce que ça peut devenir si ce n'est pas traité rapidement. *puis, plus bas, avec une sincérité nouvelle* La première fois que je suis venu ici, j'ai été… disons que je n'étais pas aussi ouvert que j'aurais dû l'être. Le Tamarin a marché. Je vous fais confiance.",
+        "travail": "*Un léger sourire amer* Je ne peux pas rédiger mes observations avec de la fièvre. Mes notes de la semaine dernière sont illisibles. Je m'en rends compte maintenant."
+      },
+      "dialogue_gueri": "*Il se lève, des couleurs revenues dans le visage, les yeux moins jaunes* La fièvre n'est pas revenue depuis deux nuits. Les douleurs dans les membres ont disparu. *il sort son carnet et note quelque chose en silence, puis le referme et vous regarde* Merci. Vraiment. *il tend la main à la façon occidentale, hésitant un instant*",
+      "dialogue_echec": "*Il se lève, encore fatigué* Je vais me reposer davantage. Est-ce qu'il y a autre chose que vous pourriez essayer ? Je reste à votre disposition.",
+      "paiement": 40,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "patient_05",
+      "nom": "Fatou",
+      "jour_apparition": 3,
+      "heure_arrivee": "apres-midi",
+      "ordre": 14,
+      "age": 35,
+      "role": "Mère de famille",
+      "type": "simple",
+      "symptomes": [
+        "diarrhees"
+      ],
+      "maladie": "infection_digestive_legere",
+      "plantes_correctes": [
+        "Manguier",
+        "Acacia"
+      ],
+      "plante_principale": "Manguier",
+      "plante_stabilisatrice": "Acacia",
+      "dialogue_arrivee": "*Elle entre lentement, le teint terne, les lèvres sèches et gercées. Elle s'assoit avec précaution, comme si chaque mouvement lui coûtait* Je voulais pas venir, j'ai mes enfants à la maison… *voix tremblante* mais ce matin j'arrivais plus à me lever toute seule.",
+      "dialogue_questions": {
+        "enfants": "*Elle serre les mains sur ses genoux, les yeux cernés* J'ai quatre enfants. Je peux pas faire dix pas sans avoir à courir derrière un buisson. Depuis trois jours. C'est épuisant, c'est humiliant. La nuit je me lève cinq, six fois. Mes jambes tremblent quand je marche. Ce matin j'ai eu un étourdissement tellement fort en me levant que j'ai dû m'asseoir par terre et attendre que ça passe.",
+        "alimentation": "*Elle déglutit avec difficulté* J'ai presque rien mangé depuis trois jours. Même l'eau, parfois, repart aussi vite qu'elle est entrée - ça me tord le ventre en crampes, là *elle pose la main sur le bas-ventre*, par vagues qui arrivent sans prévenir. J'ai peur de boire trop parce que j'ai peur que ça empire. Je sais que c'est pas bien mais… j'ai peur.",
+        "depuis_quand": "*Elle ferme les yeux* Depuis que j'ai bu l'eau du puits du nord. D'autres au village sont malades aussi, j'crois. Ça a commencé la nuit même - des crampes violentes qui m'ont réveillée, et depuis ça ne s'arrête plus.",
+        "peur": "*La voix se brise légèrement* Si ça continue… si je m'affaiblis encore… qui prendra soin de mes petits ? Mon mari est aux champs loin d'ici. Je suis seule avec eux."
+      },
+      "dialogue_gueri": "*Elle se lève plus aisément, un peu de couleur revenue dans les joues* Je me sens plus stable. Mon ventre s'est calmé depuis hier soir. J'ai pu boire vraiment, et garder. Ce matin j'ai préparé le repas de mes enfants - debout, sans m'écrouler. C'est tout ce que je demandais.",
+      "dialogue_echec": "*Elle se lève avec effort, une main posée sur le bas-ventre* Mon corps reste fragile… Je vais rentrer m'allonger. J'espère que ça passera avant la nuit. Mes enfants ont besoin de moi.",
+      "paiement": 10,
+      "grossesse": false,
+      "enfant": true
+    },
+    {
+      "id": "gilbert_visite_3",
+      "nom": "Gilbert",
+      "jour_apparition": 3,
+      "heure_arrivee": "apres-midi",
+      "ordre": 15,
+      "age": 45,
+      "role": "Professeur du village",
+      "type": "pnj_recurrent",
+      "pnj_id": "gilbert",
+      "visite_numero": 3,
+      "visite_precedente_requise": "gilbert_visite_2",
+      "theme_histoire": "Paranoïa et humilité",
+      "symptomes": [
+        "insomnie"
+      ],
+      "maladie": "stress_emotionnel",
+      "plantes_correctes": [
+        "Bisap",
+        "Citronnelle"
+      ],
+      "plante_principale": "Bisap",
+      "plante_stabilisatrice": "Citronnelle",
+      "dialogue_arrivee": "*Il entre les yeux cernés, les traits tirés, sans la fougue habituelle. Il s'assoit lentement, comme quelqu'un qui n'a pas dormi depuis trop longtemps* Je… ne dors plus. *Il regarde le sol* Pas à cause du complot. Du moins… je crois que ce n'est pas ça.",
+      "dialogue_questions": {
+        "depuis_quand": "*Il frotte son visage des deux mains* Depuis plusieurs nuits. Je me couche, et les pensées arrivent. Des pensées désagréables. Pas sur Moussa pour une fois. Sur moi. *pause* J'ai appris que d'autres familles du quartier nord avaient été malades la même semaine que moi. Des familles qui n'ont aucun lien avec Moussa.",
+        "peur": "*Il parle plus doucement qu'à l'accoutumée* La nuit, je revois la scène - quand j'ai convoqué Moussa devant ses parents. Son visage. Il ne comprenait pas pourquoi je l'accusais. *il se tait un moment* Je me retourne dans ma natte. Je cherche le sommeil. Il ne vient pas avant l'aube.",
+        "douleur": "*Il tend ses mains légèrement tremblantes* Je suis épuisé mais je ne peux pas dormir. C'est comme si mon esprit refusait de s'éteindre. Des fois je me lève, je marche dans la cour, je rentre, je me recouche… et tout recommence.",
+        "travail": "*Il soupire* J'ai fait une erreur de calcul au tableau hier. Moi ! Un élève l'a relevée. *il secoue la tête* J'ai été incapable de corriger tellement j'avais l'esprit embrouillé. C'est inacceptable."
+      },
+      "dialogue_gueri": "*Il se lève, légèrement moins voûté* Je vais pouvoir dormir, tu crois ? *sans attendre la réponse, plus pour lui-même* J'ai des choses à régler avant de pouvoir vraiment me reposer. Des choses que j'aurais dû faire plus tôt.",
+      "dialogue_echec": "*Il se lève lentement, les yeux fatigués* Les nuits vont être longues encore… *il sort en silence, ce qui est troublant venant de lui*",
+      "paiement": 30,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "amara_visite_2",
+      "nom": "Amara",
+      "jour_apparition": 4,
+      "heure_arrivee": "matin",
+      "ordre": 16,
+      "age": 32,
+      "role": "Tisserande",
+      "type": "pnj_recurrent",
+      "pnj_id": "amara",
+      "visite_numero": 2,
+      "visite_precedente_requise": "amara_visite_1",
+      "theme_histoire": "Deuil et renaissance",
+      "symptomes": [
+        "insomnie"
+      ],
+      "maladie": "stress_emotionnel",
+      "plantes_correctes": [
+        "Bisap",
+        "Citronnelle"
+      ],
+      "plante_principale": "Bisap",
+      "plante_stabilisatrice": "Citronnelle",
+      "dialogue_arrivee": "*Elle entre, les yeux lourdement cernés, les paupières gonflées. Elle s'assoit lentement, comme quelqu'un qui n'a pas dormi depuis longtemps* C'est encore moi… Mon dos va mieux grâce à toi. Mais il y a autre chose. Je ferme les yeux et je ne dors pas. Je reste là, dans le noir, des heures entières.",
+      "dialogue_questions": {
+        "depuis_quand": "*Elle parle doucement, la voix fatiguée* Depuis notre dernière rencontre, ça a empiré. Mon corps est épuisé mais ma tête refuse de s'éteindre. Je me couche, et les pensées arrivent - les souvenirs, les regrets, les peurs pour demain. Je compte les bruits de la nuit jusqu'à l'aube.",
+        "peur": "*Elle regarde ses mains un moment avant de parler* Je rêve qu'il m'appelle depuis le fleuve. *silence* Je me réveille en pleurant, le cœur qui bat fort, et je mets une heure à réaliser où je suis. Après ça, impossible de me rendormir.",
+        "enfants": "*Elle pince les lèvres pour ne pas pleurer* Ils m'entendent la nuit. L'aîné est venu me trouver hier - il avait peur. Il m'a demandé pourquoi je pleurais dans le noir. *sa voix se casse légèrement* Je sais pas quoi lui répondre.",
+        "travail": "*Elle tend ses mains - elles tremblent légèrement* Je tisse même la nuit pour oublier. Mais mes mains tremblent de fatigue, mes yeux piquent, je fais des erreurs dans les motifs. Des pagnes que j'aurais tissés en quelques heures me prennent des jours entiers maintenant."
+      },
+      "dialogue_gueri": "*Elle ferme les yeux un instant, soupire longuement, les épaules qui descendent enfin* Je dors enfin… *Elle ouvre les yeux, ils brillent légèrement* Cette nuit, j'ai dormi jusqu'à l'aube sans me réveiller une seule fois. Merci. Je commence à voir à nouveau ce que l'avenir pourrait ressembler.",
+      "dialogue_echec": "*Elle se lève lentement, le regard vide* Je ne peux toujours pas dormir… *Elle marque une pause* Peut-être que certaines douleurs ne se soignent pas avec des plantes.",
+      "paiement": 15,
+      "grossesse": false,
+      "enfant": true
+    },
+    {
+      "id": "patient_ibrahim",
+      "nom": "Ibrahim",
+      "jour_apparition": 4,
+      "heure_arrivee": "matin",
+      "ordre": 17,
+      "age": 30,
+      "role": "Forgeron",
+      "type": "simple",
+      "symptomes": [
+        "douleurs_articulaires",
+        "rhumatismes"
+      ],
+      "maladie": "usure_forge",
+      "plantes_correctes": [
+        "Karité",
+        "Henné"
+      ],
+      "plante_principale": "Karité",
+      "plante_stabilisatrice": "Henné",
+      "dialogue_arrivee": "*Il entre, les mains enveloppées dans un tissu grossier, les doigts visiblement raides. Il s'assoit avec gêne* Mon maître m'a dit d'aller voir quelqu'un. Je voulais pas - un forgeron qui se plaint de ses mains, c'est pas bien vu dans le métier.",
+      "dialogue_questions": {
+        "depuis_quand": "*Il débande lentement ses mains - les articulations des poignets sont rouges, les jointures gonflées* Depuis la saison sèche. La forge en hiver, le froid le matin puis la chaleur intense du métal tout le jour… mes poignets ont commencé à faire des bruits. Des craquements. Puis des douleurs. Maintenant je peux plus tenir le marteau plus de vingt minutes sans que mes mains me brûlent de l'intérieur.",
+        "travail": "*Il regarde ses mains avec une frustration contenue* Je suis forgeron depuis quinze ans. J'ai forgé les outils de la moitié du village. Mes mains, c'est mes outils à moi. Sans elles… *il ne finit pas la phrase, la gorge serrée*",
+        "douleur": "*Il plie les doigts doucement, grimace à mi-chemin* Le matin au réveil c'est le pire. Je dois tremper mes mains dans l'eau chaude presque une heure avant de pouvoir les utiliser. La chaleur soulage sur le moment. Mais après une longue journée de forge, même l'eau chaude ne suffit plus. Ça gonfle, ça brûle, et la nuit les élancements me réveillent.",
+        "peur": "*Il parle moins fort* Si mes mains flanchent vraiment… le jeune apprenti prendra ma place. Et moi je ferai quoi ? Je connais que ça, la forge. Je suis bon à ça. *il serre doucement le poing, grimace*"
+      },
+      "dialogue_gueri": "*Il ouvre et ferme les mains prudemment, les yeux qui s'écarquillent* Ça… ça se plie vraiment mieux. *Il serre le poing lentement, presque normalement* Je vais pouvoir reprendre le marteau demain. Merci.",
+      "dialogue_echec": "*Il rebande ses mains avec résignation* Je vais réduire les heures à la forge pour l'instant. Merci quand même.",
+      "paiement": 20,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "patient_06",
+      "nom": "Vieil Herboriste",
+      "jour_apparition": 4,
+      "heure_arrivee": "apres-midi",
+      "ordre": 18,
+      "age": 78,
+      "role": "Gardien des plantes rares",
+      "type": "simple",
+      "symptomes": [
+        "digestion_difficile",
+        "fatigue"
+      ],
+      "maladie": "fatigue_ancienne",
+      "plantes_correctes": [
+        "Kinkéliba",
+        "Vétiver"
+      ],
+      "plante_principale": "Kinkéliba",
+      "plante_stabilisatrice": "Vétiver",
+      "dialogue_arrivee": "*Il entre à pas comptés, s'appuyant légèrement sur un bâton noueux. Il s'assoit avec lenteur et reprend son souffle avant de parler* *tousse doucement* Pardonne à un vieux de venir te voir… mais même celui qui connaît les plantes ne peut pas toujours se soigner lui-même. Il y a des choses qu'on ne voit pas en soi. J'ai encore des savoirs à transmettre - mais mon corps ralentit plus vite que mon esprit.",
+      "dialogue_questions": {
+        "savoir": "*Il regarde ses mains un moment, pensif, avant de lever les yeux* Ta grand-mère était mon élève. Elle avait des mains douées. *il s'arrête, tousse* Mon ventre me cause des soucis depuis plusieurs lunes. Il gargouille, refuse certains aliments que j'ai mangés toute ma vie. Le soir je me sens lourd, plein, alors que j'ai à peine avalé quelques bouchées. Comme si mon corps ne savait plus quoi faire de la nourriture.",
+        "foret": "*Il lève les yeux, la voix plus basse* Et la fatigue… elle ne me lâche plus. Pas la fatigue de l'effort - une fatigue qui vient de l'intérieur, profonde, comme si mes forces fondaient sans raison. Je perds du poids sans le vouloir. Mes jambes se fatiguent vite - je dois m'asseoir à mi-chemin entre ma case et le jardin. *un sourire amer* C'est peu comme distance, pour un homme qui a traversé des forêts entières.",
+        "depuis_quand": "*Il soupire* Mon corps décline depuis plusieurs saisons. Mais cette lune, c'est plus marqué. Le matin, la fatigue me retient couché bien après l'aube. Avant, je me levais avec les oiseaux.",
+        "peur": "*Sa voix se fait plus grave* Je crains de partir avant d'avoir transmis tout ce que je sais. *il tousse à nouveau* Les racines de vétiver près de la source sacrée, les secrets de préparation du kinkéliba… Les jeunes ne s'intéressent plus aux plantes. Toi, tu es différent."
+      },
+      "dialogue_gueri": "*Il hoche la tête lentement, un léger sourire aux lèvres* Tu es digne de porter ce savoir. Ce matin, mon ventre s'est réveillé calme. J'ai marché jusqu'au grand fromager sans m'arrêter. C'est peu pour les jeunes. Pour moi, c'est une victoire. Garde ces plantes en mémoire, jeune guérisseur.",
+      "dialogue_echec": "*Il se lève avec dignité, malgré la fatigue visible dans ses traits* Le temps ne ralentit pas pour les vieux herboristes. *il tousse doucement* C'est l'ordre des choses. *il secoue la tête doucement et s'en va à petits pas*",
+      "paiement": 10,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "patient_mariam",
+      "nom": "Mariam",
+      "jour_apparition": 4,
+      "heure_arrivee": "apres-midi",
+      "ordre": 19,
+      "age": 33,
+      "role": "Femme du village",
+      "type": "simple",
+      "symptomes": [
+        "infection_urinaire"
+      ],
+      "maladie": "infection_urinaire",
+      "plantes_correctes": [
+        "Bisap",
+        "Citronnelle"
+      ],
+      "plante_principale": "Bisap",
+      "plante_stabilisatrice": "Citronnelle",
+      "dialogue_arrivee": "*Elle entre rapidement, regarde derrière elle pour s'assurer qu'elle est seule, et s'assoit en croisant les jambes* Bonjour. *elle baisse la voix* Je vais parler vite parce que c'est… c'est intime.",
+      "dialogue_questions": {
+        "depuis_quand": "*Elle parle à mi-voix, les yeux baissés* Depuis une semaine. Des brûlures quand je vais aux latrines. Au début je pensais que ça passerait seul. Ça empire. Maintenant j'ai envie d'aller aux latrines toutes les heures, et à chaque fois c'est une brûlure. Et je reviens avec presque rien - juste la douleur.",
+        "symptomes": "*Elle grimace légèrement, croise un peu plus les jambes* Parfois j'ai des douleurs ici *elle montre le bas du ventre* même quand je suis juste assise. Une pression, une douleur sourde. Hier soir j'avais aussi un peu de fièvre - mes reins tiraient fort. Je me suis levée trois fois dans la nuit.",
+        "peur": "*Elle relève les yeux* Ma belle-mère dit que c'est parce que je bois pas assez. Elle a peut-être raison. Mais la brûlure… vraiment je supporte plus. Et j'ai peur que ça monte et que ça abîme quelque chose à l'intérieur.",
+        "alimentation": "*Elle secoue la tête doucement* Je force des gorgées d'eau mais boire me donne envie d'y aller encore plus souvent. Et ça brûle encore plus après. Je suis épuisée de ces allers-retours toute la journée."
+      },
+      "dialogue_gueri": "*Elle se lève avec un soulagement visible sur le visage* Les brûlures ont presque disparu. J'ai dormi toute la nuit sans me lever. *elle souffle* Merci. Et je boirai plus d'eau aussi, votre belle-mère avait raison là-dessus.",
+      "dialogue_echec": "*Elle se lève, encore inconfortable* Je vais boire davantage et essayer de tenir. Si ça empire je reviendrai.",
+      "paiement": 15,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "gilbert_visite_4",
+      "nom": "Gilbert",
+      "jour_apparition": 4,
+      "heure_arrivee": "apres-midi",
+      "ordre": 20,
+      "age": 45,
+      "role": "Professeur du village",
+      "type": "pnj_recurrent",
+      "pnj_id": "gilbert",
+      "visite_numero": 4,
+      "visite_precedente_requise": "gilbert_visite_3",
+      "theme_histoire": "Paranoïa et humilité",
+      "symptomes": [
+        "digestion_difficile",
+        "fatigue"
+      ],
+      "maladie": "epuisement_emotionnel",
+      "plantes_correctes": [
+        "Kinkéliba",
+        "Kola"
+      ],
+      "plante_principale": "Kinkéliba",
+      "plante_stabilisatrice": "Kola",
+      "dialogue_arrivee": "*Il entre, mine défaite, sans son boubou habituel bien repassé. Il s'assoit lourdement, les épaules basses* Je reviens. *soupir* Mon ventre a recommencé à faire des siennes - mais cette fois je ne blâme personne. C'est moi qui ai mal mangé depuis des jours. Je n'ai pas faim. Je grignote à peine et ça ballonne, ça pèse lourd.",
+      "dialogue_questions": {
+        "depuis_quand": "*Il parle à voix basse, sans énergie* Depuis que j'ai appris pour le puits. Je mange peu, je digère mal ce que j'avale. Mon ventre gargouille, il refuse les repas normaux. Et la fatigue… elle est là en permanence. Pas comme avant où j'étais épuisé d'agitation. Là c'est une fatigue lourde, vide.",
+        "peur": "*Il regarde ses mains* J'ai convoqué Moussa devant tout le village. Son père m'a regardé d'une façon… *il s'arrête* J'ai du mal à me regarder dans l'eau depuis. Je pense que mon corps ressent ce que je n'arrive pas à dire.",
+        "travail": "*Il hausse légèrement les épaules* Je continue d'enseigner. C'est tout ce que je sais faire. Mais la voix me manque parfois à mi-phrase. Je m'assois plus souvent que d'habitude. Les élèves le remarquent. Moussa surtout - il me regarde différemment depuis quelques jours. Pas avec rancœur. Avec quelque chose d'autre que je ne mérite pas encore.",
+        "alimentation": "*Il grimace* Je force quelques bouchées le matin et mon ventre les refuse après. Des lourdeurs, des ballonnements, parfois des crampes légères. Je n'ai juste… plus d'appétit. La nourriture n'a plus de goût en ce moment."
+      },
+      "dialogue_gueri": "*Il se lève, un peu plus de couleur dans le visage* Merci. *il hésite, puis* Demain matin, avant la classe, je vais aller voir la famille de Moussa. *il n'ajoute rien, mais c'est la première fois qu'il le dit à voix haute*",
+      "dialogue_echec": "*Il se lève sans conviction* Je vais manger un peu ce soir. Essayer, du moins. *il sort, les mains dans le dos*",
+      "paiement": 25,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "amara_visite_3",
+      "nom": "Amara",
+      "jour_apparition": 5,
+      "heure_arrivee": "matin",
+      "ordre": 21,
+      "age": 32,
+      "role": "Tisserande",
+      "type": "pnj_recurrent",
+      "pnj_id": "amara",
+      "visite_numero": 3,
+      "visite_precedente_requise": "amara_visite_2",
+      "theme_histoire": "Deuil et renaissance - Fin",
+      "symptomes": [],
+      "maladie": "visite_remerciement",
+      "plantes_correctes": [],
+      "plante_principale": null,
+      "plante_stabilisatrice": null,
+      "dialogue_arrivee": "*Elle entre différemment cette fois - la tête droite, les yeux reposés. Un léger sourire qu'on ne lui avait pas vu avant. Elle pose un pagne plié soigneusement sur la table avant même de s'asseoir* Je viens te remercier. *elle sourit doucement* Grâce à toi, j'ai retrouvé le sommeil et la force de continuer. Mes enfants sourient à nouveau - et moi avec eux.",
+      "dialogue_questions": {
+        "enfants": "*Elle joint les mains, apaisée* Ils vont bien maintenant. L'aîné m'aide même à tisser - il apprend vite. *elle marque une pause, les yeux brillants* Il a les mains de son père.",
+        "travail": "*Elle regarde ses mains, cette fois sans douleur ni tremblement* J'ai repris le métier avec sérénité. Je tisse des pagnes plus beaux qu'avant, je crois. Comme si ma main avait trouvé un rythme nouveau.",
+        "savoir": "*Elle te regarde avec sincérité* Ta grand-mère serait fière de toi. Tu as son cœur et ses mains. Je le sens."
+      },
+      "dialogue_gueri": "*Elle pousse doucement le pagne vers toi* Tu as honoré la mémoire de ta grand-mère. Je ne t'oublierai jamais. *elle se lève, se retourne une dernière fois sur le pas de la porte* Prends soin de toi aussi, guérisseur.",
+      "dialogue_echec": "*Elle baisse les yeux un moment, puis relève la tête avec courage* Je vais quitter le village pour recommencer ailleurs. Trop de souvenirs ici… Peut-être que le changement sera mon remède.",
+      "paiement": 50,
+      "cadeau": "pagne_precieux",
+      "grossesse": false,
+      "enfant": true
+    },
+    {
+      "id": "renaud_visite_3",
+      "nom": "Docteur Renaud",
+      "jour_apparition": 5,
+      "heure_arrivee": "matin",
+      "ordre": 22,
+      "age": 48,
+      "role": "Médecin français",
+      "type": "pnj_recurrent",
+      "pnj_id": "renaud",
+      "visite_numero": 3,
+      "visite_precedente_requise": "renaud_visite_2",
+      "theme_histoire": "De la méfiance à l'humilité - Fin",
+      "symptomes": [],
+      "maladie": "visite_remerciement",
+      "plantes_correctes": [],
+      "plante_principale": null,
+      "plante_stabilisatrice": null,
+      "dialogue_arrivee": "*Il entre avec une caisse de livres qu'il pose soigneusement sur la table. Il est rasé de près, reposé, les yeux clairs. Il s'assoit et prend un moment avant de parler* Je suis venu vous remercier, et faire quelque chose que j'aurais dû faire dès le début de mon séjour ici.",
+      "dialogue_questions": {
+        "savoir": "*Il ouvre la caisse - des livres de médecine, des encyclopédies de botanique en français aux planches détaillées* Ce sont mes livres de référence. Il y a là-dedans des descriptions de plantes africaines faites par des botanistes européens - certaines descriptions sont inexactes, je le sais maintenant. Mais les planches botaniques sont précises. *il fait glisser un volume vers vous* Peut-être que ça peut vous être utile, comme base de comparaison.",
+        "echange": "*Il parle avec une sincérité qui n'était pas là lors de sa première visite* J'ai passé quinze ans à étudier la médecine en France. J'arrive ici et je me rends compte que certains effets que je ne comprenais pas théoriquement - des mécanismes sur le foie, sur la tension - existent dans vos pratiques depuis des siècles. *il marque une pause* Je ne dis pas que c'est identique à ce que nous faisons. Mais j'avais tort d'être aussi fermé.",
+        "village": "*Il sourit, maladroitement mais sincèrement* Les gens ici ont été patients avec moi. Même quand je ne le méritais probablement pas. *il sort un petit carnet tout neuf* J'ai commencé à apprendre quelques mots en bambara. *il prononce quelques mots avec un accent français prononcé* C'est difficile. Mais je continue."
+      },
+      "dialogue_gueri": "*Il se lève, tend la main franchement cette fois* Je reste encore quelques mois. Si vous avez besoin de moi - des plaies à recoudre, des fractures, des soins qui nécessitent des instruments - je suis là. *il regarde la caisse de livres* On peut être utiles l'un à l'autre, je crois. Vraiment.",
+      "dialogue_echec": "*Il laisse quand même les livres sur la table* Gardez-les. Même si je n'ai pas pu être plus utile ici, ce que vous faites mérite d'être connu et respecté. *il sort, les mains dans les poches*",
+      "paiement": 50,
+      "cadeau": "encyclopedie_botanique",
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "patient_rokia",
+      "nom": "Rokia",
+      "jour_apparition": 5,
+      "heure_arrivee": "apres-midi",
+      "ordre": 23,
+      "age": 67,
+      "role": "Ancienne du village",
+      "type": "simple",
+      "symptomes": [
+        "constipation"
+      ],
+      "maladie": "constipation_chronique",
+      "plantes_correctes": [
+        "Séné",
+        "Basilic"
+      ],
+      "plante_principale": "Séné",
+      "plante_stabilisatrice": "Basilic",
+      "dialogue_arrivee": "*Elle entre à pas lents mais assurés, le dos droit malgré l'âge. Elle s'assoit et plante ses yeux dans les vôtres sans gêne* J'ai un problème de ventre. Mon ventre ne travaille plus depuis dix jours et je commence à en avoir assez.",
+      "dialogue_questions": {
+        "depuis_quand": "*Elle croise les bras avec tranquillité* Dix jours. Pas une fois en dix jours. J'ai mangé du tamarin, bu mes propres décoctions - je connais quelques plantes moi aussi, tu sais, j'ai soixante-sept ans. *elle frappe doucement son ventre du plat de la main* Mais là, rien ne sort. Il est dur comme de la terre cuite.",
+        "symptomes": "*Elle détaille avec un pragmatisme déconcertant* Mon ventre gonfle jusqu'au soir. Des douleurs sourdes qui vont et viennent, comme quelque chose qui cherche à passer et qui n'y arrive pas. Des gaz qui ne sortent pas non plus. *elle lève un sourcil* Et depuis deux jours j'ai plus faim du tout - même la vue du riz me dégoûte un peu. C'est inhabituel pour moi qui mange normalement comme quatre.",
+        "peur": "*Elle hausse légèrement les épaules* J'ai soixante-sept ans. J'ai accouché sept fois. Je connais le corps et ses caprices. Mais dix jours c'est long, et j'ai des choses à faire. Je peux pas passer mes journées à attendre que ça se décide.",
+        "travail": "*Elle sourit légèrement* Je m'occupe de mes petits-enfants. Je jardine. Je participe aux décisions des anciens du village. *elle pointe un doigt* Tout ça nécessite que je sois en état de fonctionner correctement. Ce ventre bloqué me ralentit et ça m'énerve."
+      },
+      "dialogue_gueri": "*Elle se lève, s'étire discrètement, le visage soulagé* Ça a marché cette nuit. *un sourire rare mais sincère* Je savais que quelqu'un dans ce village connaissait encore les vraies plantes. Merci.",
+      "dialogue_echec": "*Elle se lève, toujours aussi digne* Bien. Je vais essayer autre chose. Je connais une femme dans le village d'à côté qui prépare des décoctions puissantes. *elle repart avec la même assurance qu'à son arrivée*",
+      "paiement": 15,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "patient_seydou",
+      "nom": "Seydou",
+      "jour_apparition": 5,
+      "heure_arrivee": "apres-midi",
+      "ordre": 24,
+      "age": 19,
+      "role": "Jeune berger",
+      "type": "simple",
+      "symptomes": [
+        "vers_intestinaux"
+      ],
+      "maladie": "parasitose_intestinale",
+      "plantes_correctes": [
+        "Papayer",
+        "Dartrier"
+      ],
+      "plante_principale": "Papayer",
+      "plante_stabilisatrice": "Dartrier",
+      "dialogue_arrivee": "*Il entre en se grattant machinalement le ventre, l'air embarrassé, les yeux qui fuient* Bonjour… c'est mon ventre. Mais c'est bizarre, mon ventre. Je sais pas bien comment expliquer.",
+      "dialogue_questions": {
+        "depuis_quand": "*Il s'assoit, hésitant* Depuis un mois peut-être. Mon ventre grogne tout le temps - même après avoir mangé, il grogne comme si j'avais rien avalé. Et parfois la nuit, ça démange tellement que je me gratte dans mon sommeil et je me réveille les mains dans le ventre. C'est bizarre.",
+        "symptomes": "*Il baisse encore la voix, gêné* J'ai vu… dans mes selles… des petites choses. Blanches. Fines. *il ne dit pas le mot* J'en ai parlé à personne parce que c'est honteux. Mais ça fait un mois et je maigris sans manger moins. Mes bras maigrissent. *il montre ses avant-bras* Je garde des troupeaux toute la journée - j'ai besoin de mes forces pour ça.",
+        "peur": "*Il se racle la gorge* Je mange des fruits des arbres quand j'ai faim dans les pâturages. Mon père dit que c'est de là que ça vient. Il dit que je mange comme les chèvres. *petit sourire gêné* Il a peut-être raison.",
+        "travail": "*Il se redresse un peu* Je garde les troupeaux de trois familles du village. C'est une responsabilité. Si les bêtes se perdent parce que je suis distrait par mon ventre qui grogne et qui démange… les familles me feront plus confiance."
+      },
+      "dialogue_gueri": "*Il se lève, se tient le ventre surpris* Ça a beaucoup bougé cette nuit… mais ce matin, pour la première fois depuis un mois, mon ventre est vraiment calme. Et je me suis pas gratté. *sourire soulagé* Merci.",
+      "dialogue_echec": "*Il se lève, encore embarrassé* Je vais faire attention à ce que je mange dans les pâturages. Merci quand même.",
+      "paiement": 10,
+      "grossesse": false,
+      "enfant": false
+    },
+    {
+      "id": "gilbert_visite_5",
+      "nom": "Gilbert",
+      "jour_apparition": 5,
+      "heure_arrivee": "apres-midi",
+      "ordre": 25,
+      "age": 45,
+      "role": "Professeur du village",
+      "type": "pnj_recurrent",
+      "pnj_id": "gilbert",
+      "visite_numero": 5,
+      "visite_precedente_requise": "gilbert_visite_4",
+      "theme_histoire": "Paranoïa et humilité - Fin",
+      "symptomes": [],
+      "maladie": "visite_remerciement",
+      "plantes_correctes": [],
+      "plante_principale": null,
+      "plante_stabilisatrice": null,
+      "dialogue_arrivee": "*Il entre, et il n'est pas seul. Un jeune garçon d'une quinzaine d'années le suit d'un pas légèrement méfiant. Gilbert s'arrête, arrange son boubou, se racle la gorge* Voilà. Je suis venu te remercier. *il pose la main brièvement sur l'épaule du garçon* Et lui aussi voulait venir. C'est Moussa.",
+      "dialogue_questions": {
+        "moussa": "*Moussa regarde ses pieds, puis lève les yeux timidement* Monsieur Gilbert est venu chez nous hier matin. Il a parlé longtemps avec mon père. *il cherche ses mots* Il a dit que… que c'était pas ma faute. *silence gêné, mais pas hostile*",
+        "travail": "*Gilbert intervient, les yeux fixés sur un point au mur* J'ai présenté mes excuses à la famille. Officiellement. Devant témoins. *il tousse* En tant qu'homme d'éducation, je ne peux pas enseigner l'honnêteté à mes élèves si je suis incapable de la pratiquer moi-même. C'est une question de cohérence pédagogique. *sa voix tremble très légèrement sur les derniers mots*",
+        "savoir": "*Il sort un livre épais de sous son bras et le pose sur la table sans croiser ton regard* Traité de botanique médicinale. Je l'ai recopié à la main il y a vingt ans, du temps où j'étudiais encore. Il t'appartient maintenant. *pause* Moussa, dis-lui toi-même.",
+        "moussa_cadeau": "*Moussa avance d'un pas, tend un petit sachet de graines* C'est des graines de kinkéliba. Mon grand-père m'a dit que c'est une plante rare par ici. *très vite, presque inaudible* Et je voulais dire pardon pour… pour rien en fait. Mais monsieur Gilbert a dit qu'il fallait venir quand même."
+      },
+      "dialogue_gueri": "*Gilbert se lève, remet son boubou bien droit, récupère presque toute sa dignité habituelle* Tu as soigné un corps. Peut-être plusieurs. *il pose une main brève sur l'épaule de Moussa* Allons-y. On a classe dans une heure. *il s'arrête sur le seuil* Moussa est mon meilleur élève. *il sort avant que tu puisses répondre*",
+      "dialogue_echec": "*Il se lève, digne* L'affaire est close. Moussa et moi avons réglé nos différends. *il fait signe à Moussa de le suivre* Bonne continuation, apothicaire. *il sort sans se retourner*",
+      "paiement": 45,
+      "cadeau": "traite_botanique",
+      "grossesse": false,
+      "enfant": false
+    }
+  ]
+}

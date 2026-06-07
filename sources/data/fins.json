@@ -1,0 +1,252 @@
+{
+  "seuils": {
+    "total_pieces_max": 575,
+    "bonne_fin": {
+      "minimum": 288,
+      "label": "≥ 50% des pièces"
+    },
+    "fin_moyenne": {
+      "minimum": 192,
+      "maximum": 287,
+      "label": "entre 33% et 49% des pièces"
+    },
+    "mauvaise_fin": {
+      "maximum": 191,
+      "label": "< 33% des pièces"
+    }
+  },
+
+  "fins": {
+
+    "bonne_fin": {
+      "id": "bonne_fin",
+      "titre": "La Salle qui se lève",
+      "conditions": "≥ 288 pièces",
+      "saut_temporel": "7 ans plus tard",
+      "sequences": [
+        {
+          "id": "b_01",
+          "type": "narration",
+          "texte": "Sept ans ont passé.\n\nVous ne vous en rendez pas toujours compte - le temps dans un village se mesure autrement. Aux saisons, aux crues du fleuve, aux enfants qui grandissent trop vite. Il y a sept ans, vous broyiez du kinkéliba dans un mortier en bois et vous espériez juste que ça fonctionnerait. Vous ne saviez pas encore pour qui vous le faisiez vraiment. Vous ne saviez pas encore ce que vous étiez en train de commencer.\n\nCe matin-là, dans une chambre d'hôtel à Genève dont la fenêtre donne sur un lac gris et froid, vous regardez vos mains et vous les reconnaissez à peine.\n\nCes mains ont broyé du kinkéliba dans un mortier en bois pendant des années.\nElles vont tenir un micro devant cinq cents médecins."
+        },
+        {
+          "id": "b_02",
+          "type": "narration",
+          "texte": "Le Symposium International de Médecine Intégrative.\n\nQuatre jours de conférences, de panels, de dîners diplomatiques où tout le monde parle très fort de choses très sérieuses. Vous êtes inscrit le troisième jour, dixième nom sur le programme, entre un cardiologue de Tokyo et une chercheuse en neurosciences de São Paulo. Quand vous avez vu votre nom sur ce programme pour la première fois, vous l'avez relu trois fois. Pas parce que vous doutiez que c'était le vôtre. Parce que vous n'arriviez pas tout à fait à croire que ce nom-là - celui d'un apothicaire d'un village du Mali - était imprimé là, entre ces deux-là, dans cette police-là.\n\nVotre titre de présentation tient en une ligne :\n\n« Phytothérapie sahélienne : protocoles traditionnels, efficacité documentée et transmission du savoir. »\n\nDans le couloir avant d'entrer, quelqu'un vous demande si vous avez besoin d'un verre d'eau.\n\nVous dites oui.\n\nVos mains ne tremblent pas. Mais mieux vaut avoir de l'eau quand même."
+        },
+        {
+          "id": "b_03",
+          "type": "narration",
+          "texte": "La salle est grande.\n\nTrop grande pour quelqu'un qui vient d'un endroit où le plus grand bâtiment est la case du chef. Les rangées de sièges descendent en arc de cercle vers la scène, comme un amphithéâtre romain qu'on aurait habillé de moquette et de lumières froides. Des écrans de chaque côté, aussi hauts que deux fromagers l'un sur l'autre. Des casques de traduction sur chaque siège - anglais, français, espagnol, mandarin.\n\nVous êtes dans ces casques. Votre voix va voyager en quatre langues simultanément.\n\nVous montez sur scène.\nVous allumez le premier diaporama.\nVous regardez la salle une fois, entière, sans chercher personne en particulier.\n\nEt vous commencez à parler du kinkéliba."
+        },
+        {
+          "id": "b_04",
+          "type": "narration",
+          "texte": "Vous parlez d'abord de ce que la science dit.\n\nLes études que le Docteur Renaud a initiées depuis son retour en France, celles que d'autres chercheurs ont reprises et amplifiées, les publications dans les journaux qui refusaient d'y croire jusqu'à ce que les données les y obligent. Vous parlez de molécules actives, de mécanismes hépatiques, de protocoles documentés sur des centaines de patients. Vous citez des chiffres. Vous utilisez leur vocabulaire, leurs outils, leur façon de mesurer les choses.\n\nLa salle prend des notes. Des centaines de stylos qui grattent le papier en même temps - ça fait un bruit étrange, presque comme la pluie.\n\nPuis vous éteignez le diaporama.\n\nL'écran devient noir.\n\nEt vous parlez d'Aminata."
+        },
+        {
+          "id": "b_05",
+          "type": "narration",
+          "texte": "Vous parlez d'une pêcheuse dont les bras ne lui obéissaient plus. Qui rentrait bredouille parce que ses forces la lâchaient avant le coucher du soleil. Dont le ventre refusait de travailler après chaque repas. Qui était venue vous voir parce que ses jambes l'avaient amenée là toutes seules, comme si son corps savait quelque chose qu'elle ne savait pas encore.\n\nVous parlez d'un forgeron de trente ans dont les mains - ses outils, sa vie entière - avaient commencé à le trahir. Qui ne voulait pas se plaindre parce qu'un forgeron qui se plaint de ses mains, ça ne se fait pas. Qui serrait le poing sur votre table pour vous montrer jusqu'où il pouvait aller, et qui s'arrêtait à mi-chemin, la mâchoire serrée.\n\nVous parlez d'une tisserande qui pleurait dans le noir et dont les enfants faisaient semblant de ne pas entendre. Qui est venue trois fois en quelques mois, chaque fois avec quelque chose de différent à soigner - le dos, le sommeil, le deuil - parce que le corps et l'âme ne savent pas toujours se soigner séparément.\n\nVous parlez d'un professeur qui avait accusé un enfant innocent d'empoisonnement et qui était revenu cinq fois, de plus en plus défait, jusqu'à entrer un matin avec cet enfant à ses côtés et poser un livre recopié à la main sur votre table.\n\nDes rires discrets dans la salle. Doux, reconnaissants, humains.\n\nVous parlez d'un médecin français qui était arrivé avec des certitudes plein les poches et qui était reparti avec des encyclopédies dans les bras et un peu plus d'humilité dans le cœur.\n\nDans la troisième rangée, le Docteur Renaud se racle la gorge et regarde le plafond avec l'air de quelqu'un qui n'a soudainement plus nulle part où poser les yeux."
+        },
+        {
+          "id": "b_06",
+          "type": "scene",
+          "texte": "C'est à ce moment-là que vous les voyez.\n\nVous ne les aviez pas cherchés depuis la scène - vous aviez appris à ne pas regarder la salle trop tôt, de peur de perdre le fil de vos mots. Mais maintenant que vous parlez d'eux, vos yeux les trouvent un par un, comme si chaque nom que vous prononcez allumait une lumière sur un visage.\n\nAmara est au premier rang.\n\nElle n'avait jamais mis les pieds en Europe avant aujourd'hui - elle vous l'avait dit dans l'avion avec ce calme particulier qui est le sien, ce calme qui cache beaucoup de choses sans les trahir. Elle porte un de ses pagnes, le plus beau, celui aux motifs complexes qui racontent une histoire que les yeux comprennent sans les mots. Elle est assise très droite, les mains jointes sur les genoux, et elle vous regarde avec une expression que vous connaissez bien maintenant.\n\nElle vous avait regardé de la même façon le jour où elle était entrée dans votre échoppe pour la première fois, hésitante sur le pas de la porte, les yeux légèrement gonflés, les épaules rentrées.\n\nSauf que là, elle ne tremble pas.\nSauf que là, elle sourit."
+        },
+        {
+          "id": "b_07",
+          "type": "scene",
+          "texte": "Gilbert est assis trois rangs derrière elle.\n\nIl a son carnet ouvert sur les genoux, son stylo à la main, dans sa position habituelle - prêt à noter, prêt à classer, prêt à transformer ce qu'il entend en informations exploitables. Vous auriez parié n'importe quoi qu'il prendrait des notes même ici, même maintenant, même dans cette salle où il ne devrait être que spectateur.\n\nMais le stylo ne bouge pas.\n\nIl ne bouge pas parce que Gilbert écoute. Pas avec son cerveau de professeur qui trie et organise - il écoute avec autre chose, quelque chose qu'il a mis du temps à retrouver et qu'il n'utilise pas souvent. Son visage fait quelque chose d'inhabituel, quelque chose que vous ne lui avez vu que deux fois : une fois quand Moussa lui avait présenté ses excuses à voix basse dans la cour de l'école, et une fois quand un de ses élèves avait résolu un problème de mathématiques que lui-même n'avait pas su résoudre devant le tableau.\n\nIl est fier.\n\nPas fier comme quelqu'un qui s'attribuerait le mérite de ce qu'il entend. Fier comme quelqu'un qui a vu quelque chose naître, tout petit et fragile, et qui se souvient exactement de ce que ça ressemblait au début, et qui mesure maintenant la distance parcourue entre ce début et cet instant."
+        },
+        {
+          "id": "b_08",
+          "type": "scene",
+          "texte": "Plus loin dans la salle, Demba.\n\nL'ancien guerrier a mis un grand boubou bleu pour l'occasion - il vous l'avait montré avant de partir du village, en vous demandant avec un sérieux absolu si c'était approprié pour « ces réunions de médecins en Europe ». Vous lui aviez dit que oui. C'était peut-être la tenue la plus appropriée de toute la salle.\n\nIl est assis très droit, les bras croisés sur la poitrine, comme il s'assoit toujours - mais ses yeux bougent lentement sur la salle, balayant les rangées, évaluant les visages, estimant les distances. Il fait ça depuis vingt-cinq ans dans le noir autour du village. Il le fait ici aussi, dans cet amphithéâtre genevois, parce qu'un homme qui garde ne s'arrête pas de garder juste parce que le lieu a changé.\n\nQuand son regard croise le vôtre depuis la scène, il ne sourit pas - il ne sourit jamais vraiment. Mais il hoche la tête, une seule fois, lente et délibérée.\n\nC'est sa façon à lui de dire tout ce qu'il ne dira jamais à voix haute."
+        },
+        {
+          "id": "b_09",
+          "type": "scene",
+          "texte": "Et dans le coin de la troisième rangée, légèrement décalé comme quelqu'un qui ne voulait pas trop se montrer, il y a quelqu'un que vous n'attendiez pas.\n\nMoussa.\n\nIl a vingt-deux ans maintenant. Les mains de quelqu'un qui travaille - il a repris la forge de son père depuis deux ans, et ça se voit dans la façon dont il tient ses bras, légèrement écartés du corps, avec cette habitude des gens qui ont l'habitude de manier des choses lourdes. Il a fait le voyage parce que Gilbert avait insisté et parce qu'il avait voulu voir.\n\nIl regarde la scène avec une intensité tranquille, et quand vous parlez du professeur et de l'enfant innocent et du livre recopié à la main - vous le voyez sourire. Pas d'un grand sourire. Juste un sourire du coin des lèvres, comme quelqu'un qui reconnaît une histoire dont il fait partie et qui est content de la façon dont elle a été racontée."
+        },
+        {
+          "id": "b_10",
+          "type": "narration",
+          "texte": "Vous finissez de parler.\n\nVous reposez le micro. Vous reculez d'un demi-pas. Vos mains - celles qui ont broyé le kinkéliba, celles qui ont dosé le tamarin, celles qui ont tendu des remèdes à des gens qui avaient besoin d'être entendus autant que soignés - vos mains restent le long de votre corps, immobiles.\n\nIl y a un silence.\n\nPas le silence gêné d'une salle qui ne sait pas comment réagir. Pas le silence poli d'un public qui applaudit par politesse. Le silence bref et dense de cinq cents personnes qui laissent quelque chose se déposer en elles avant de répondre. Le silence de ceux qui ont reçu quelque chose qu'ils ne savaient pas qu'ils attendaient.\n\nPuis quelqu'un commence à applaudir.\nPuis deux.\nPuis toute une rangée.\nPuis la salle.\n\nPuis tout le monde se lève."
+        },
+        {
+          "id": "b_11",
+          "type": "scene",
+          "texte": "Vous ne regardez pas la salle debout.\n\nVous regardez le premier rang.\n\nAmara s'est levée avec les autres. Elle applaudit, et ses yeux brillent d'une façon qu'elle ne pourrait probablement pas expliquer si on lui demandait - une fierté mêlée d'autre chose, de reconnaissance, de tout ce qu'elle a traversé pour arriver jusqu'à ce fauteuil dans cette salle dans cette ville froide et grise au bord d'un lac. Elle a perdu quelqu'un. Elle a failli perdre le sommeil et le goût de continuer. Elle a tissé dans le noir pour oublier et elle a appris à tisser pour autre chose ensuite.\n\nElle est là maintenant.\nDebout.\nLes mains qui applaudissent.\nLes yeux qui brillent.\n\nGilbert a refermé son carnet et il applaudit avec cette concentration qu'il met dans tout ce qu'il fait, comme s'il voulait que chaque battement de ses mains soit le meilleur battement possible. Moussa applaudit à côté de lui, les yeux vers la scène, et il a toujours ce sourire du coin des lèvres qui dit qu'il est content de la façon dont l'histoire s'est terminée.\n\nDemba n'applaudit pas - il ne l'a jamais fait, il ne le fera jamais, ce n'est pas dans sa nature. Mais il s'est levé.\n\nC'est suffisant. C'est plus que suffisant.\n\nEt le Docteur Renaud, dans sa troisième rangée, applaudit les bras tendus, fort, comme s'il essayait de rattraper sept ans de retard en une seule minute."
+        },
+        {
+          "id": "b_12",
+          "type": "narration",
+          "texte": "Ce soir-là, dans un restaurant au bord du lac, ils sont tous là autour d'une grande table en bois sombre.\n\nAmara touche le bois verni du bout des doigts et dit que c'est beau mais qu'elle préfère le bois de chez elle, celui qui sent quelque chose. Gilbert a sorti son carnet et demande au serveur le nom exact du vin qu'on leur a servi, l'appellation, le cépage, le domaine - le serveur répond avec un plaisir évident, il n'est pas habitué à cette qualité d'attention. Moussa regarde par la fenêtre le lac noir et les lumières qui s'y reflètent et il ne dit rien mais vous voyez à son visage qu'il enregistre tout.\n\nDemba mange sans parler mais il mange beaucoup, ce qui chez lui signifie qu'il est profondément satisfait de la situation.\n\nLe Docteur Renaud commande pour tout le monde en français avec l'assurance de quelqu'un qui connaît les cartes de restaurant, puis il réalise qu'il n'a demandé à personne ce qu'il voulait et il se reprend, légèrement gêné. Amara lui dit que c'est très bien, qu'elle ne sait pas lire le menu de toute façon, et qu'elle mangera de tout.\n\n- Tout ?\n- Tout. Chez nous, refuser à table c'est offenser celui qui a cuisiné.\n\nRenaud acquiesce avec le sérieux de quelqu'un qui prend note mentalement.\n\nQuand les plats arrivent, Renaud tente de manger avec les couverts, regarde Amara qui a naturellement pris le pain pour saucer, hésite, pose sa fourchette. Amara lève les yeux, voit sa main suspendue dans le vide, et sans rien dire elle lui montre comment faire. Il rougit légèrement. Il recommence. Il mange mieux.\n\nVous les regardez tous, un par un.\n\nVous pensez au village. Au fromager. Au fleuve la nuit et à son chant. À cette première matinée où Aminata était entrée dans votre échoppe avec ses épaules voûtées et son long soupir, et à comment vous ne saviez pas encore que tout commençait là.\n\nVous pensez que le monde est étrange et grand et infiniment plus petit qu'il en a l'air depuis un village."
+        },
+        {
+          "id": "b_13",
+          "type": "narration",
+          "texte": "Le lendemain, trois journaux médicaux relaient votre présentation.\nLe surlendemain, deux universités africaines vous écrivent.\nLa semaine suivante, l'OMS vous contacte pour un groupe de travail.\n\nVous rentrez au village.\n\nSur le chemin depuis la route principale, vous croisez des gens que vous connaissez. Certains vous saluent comme avant - la main à la poitrine, le nom dit doucement. D'autres s'arrêtent un peu plus longtemps. Vous sentez quelque chose dans leurs yeux que vous ne saviez pas y lire au début.\n\nDevant votre porte, un panier.\n\nDu poisson frais - les meilleurs de la pêche, vous le savez à la taille, à l'espèce, aux marques du filet. Aminata. Elle n'a rien laissé d'autre. Pas de mot, pas d'explication. Juste le panier, posé là, qui dit tout ce qu'il y a à dire.\n\nVous ouvrez votre porte.\n\nIl y a quelqu'un qui attend derrière.\n\nVous commencez à écouter."
+        },
+        {
+          "id": "b_fin",
+          "type": "conclusion",
+          "texte": "Certaines personnes changent le monde en partant très loin.\n\nVous, vous l'avez changé en restant vous-même.\nEn écoutant les gens que tout le monde entendait déjà mais que personne n'écoutait vraiment.\nEn prenant au sérieux ce que d'autres appelaient superstition.\nEn faisant confiance aux plantes, à la terre, et à la mémoire des anciens.\n\nLa médecine africaine n'avait pas besoin d'être reconnue pour être vraie.\nElle l'a toujours été.\n\nVous avez juste aidé le reste du monde à ouvrir les yeux.\n\n- FIN -"
+        }
+      ]
+    },
+
+    "fin_moyenne": {
+      "id": "fin_moyenne",
+      "titre": "Les Racines Tiennent",
+      "conditions": "entre 192 et 287 pièces",
+      "saut_temporel": "Quelques mois plus tard",
+      "sequences": [
+        {
+          "id": "m_01",
+          "type": "narration",
+          "texte": "Quelques mois ont passé.\n\nPas assez pour que les choses basculent dans un sens ou dans l'autre. Assez pour comprendre où on en est vraiment - pas dans les grands récits qu'on se raconte sur soi-même, mais dans les faits, dans les petits faits quotidiens qui ne mentent jamais. Le marché le jeudi. La porte ouverte le matin. Les gens qui passent et ceux qui entrent. Ce qui tient, ce qui ne tient pas.\n\nVoilà où vous en êtes.\n\nC'est à la fois moins et plus que vous ne l'imaginiez."
+        },
+        {
+          "id": "m_02",
+          "type": "narration",
+          "texte": "Le village n'a pas changé de visage, et c'est à la fois rassurant et légèrement déconcertant.\n\nVous pensiez peut-être, au fond, que vos succès changeraient quelque chose à la façon dont les gens vous regardent. Qu'il y aurait une différence perceptible entre l'avant et l'après. Il y en a une, mais elle est subtile - dans la façon dont on vous salue, dans la façon dont un père vous envoie ses enfants plutôt que de les emmener lui-même, dans la façon dont certaines personnes s'arrêtent un peu plus longtemps devant votre échoppe avant de continuer leur chemin.\n\nVous n'êtes pas encore une évidence pour tout le village.\nMais vous n'êtes plus une curiosité non plus.\n\nC'est un début. C'en est un vrai."
+        },
+        {
+          "id": "m_03",
+          "type": "narration",
+          "texte": "Vous avez réussi certaines guérisons avec une précision qui vous a surpris vous-même - des moments où la plante, le dosage, la préparation et le moment se sont alignés parfaitement et où vous avez vu quelqu'un repartir différent de la façon dont il était entré. Ces moments-là, vous les gardez quelque part. Pas dans un carnet - dans le corps, dans les mains qui savent refaire les mêmes gestes, dans les yeux qui ont vu ce que le remède peut faire quand tout est juste.\n\nD'autres soins ont été plus laborieux. Des patients qui sont revenus deux, trois fois, qui repartaient un peu mieux et revenaient avec autre chose. Certains ont cherché de l'aide ailleurs. Vous ne leur en voulez pas. Vous auriez fait pareil.\n\nVous avez appris que la guérison n'est pas toujours linéaire et que votre rôle n'est pas toujours d'avoir la réponse. Parfois c'est de rester là pendant que le corps cherche la sienne."
+        },
+        {
+          "id": "m_04",
+          "type": "scene",
+          "personnage": "Binta",
+          "texte": "Binta revient parfois.\n\nPas toujours pour ses mains - elles vont mieux, pas parfaitement, mais mieux, suffisamment pour qu'elle tienne la houe jusqu'en fin de matinée sans s'arrêter. Elle revient parce que votre échoppe est un des rares endroits du village où elle peut s'asseoir et parler de ce qu'elle veut, et où on l'écoute vraiment, sans lui répondre avant qu'elle ait fini.\n\n*Elle s'assoit, pose ses mains sur ses genoux, les regarde un moment* Ces mains ont travaillé pendant cinquante ans, tu sais. Je leur dois bien un peu de gentillesse maintenant. *un sourire bref* C'est toi qui m'as appris ça. Avant je les forçais même quand elles criaient. Maintenant j'écoute un peu plus.\n\nElle repart avec un onguent de karité que vous avez préparé pour l'hiver qui approche.\n\nElle ne vous remercie pas à chaque fois. Mais elle revient.\nEt ça compte autant."
+        },
+        {
+          "id": "m_05",
+          "type": "scene",
+          "personnage": "Fatou",
+          "texte": "Fatou vous a envoyé ses enfants un matin.\n\nPas parce qu'ils étaient malades. Juste pour vous les montrer. Ils sont entrés en file, du plus grand au plus petit, le plus petit avec un morceau de pain dans le poing qu'il n'a pas lâché de tout le temps de la visite. Fatou était sur le pas de la porte, elle ne rentrait pas, comme si montrer n'était pas la même chose qu'entrer.\n\n*Elle fait un geste de la tête vers eux* Ils vont bien. Tous les quatre. *elle marque une pause* Je voulais que tu les voies bien portants.\n\nElle n'a rien dit de plus. Elle n'avait pas besoin.\n\nLes enfants sont restés cinq minutes, ont regardé vos bocaux avec les yeux ronds, puis sont ressortis comme ils étaient entrés - en file, du plus grand au plus petit. Fatou a refermé la porte doucement derrière eux.\n\nVous avez pensé à elle ce jour-là, pâle et gercée sur cette chaise, qui disait j'ai peur de boire parce que j'ai peur que ça empire. Vous avez pensé à la distance entre ce moment-là et celui-ci.\n\nCe n'est pas rien, cette distance."
+        },
+        {
+          "id": "m_06",
+          "type": "scene",
+          "personnage": "Amara",
+          "texte": "Amara tisse.\n\nSon dos va mieux - pas parfaitement, elle le sent encore dans les longues journées au métier, mais suffisamment pour ne plus s'arrêter toutes les heures. Elle a appris à s'écouter, à faire des pauses avant que la brûlure commence plutôt qu'après.\n\nLe deuil avance à son propre rythme. Vous l'avez compris en la regardant - on ne guérit pas le deuil avec des plantes. On aide le corps à ne pas s'effondrer pendant que l'âme fait son travail. C'est tout ce qu'on peut faire. C'est déjà beaucoup.\n\n*Elle est passée un après-midi sans raison particulière, a déposé un bout de tissu sur votre table - un morceau d'essai, avec un motif inachevé* Je travaille sur quelque chose de nouveau, elle a dit. Je sais pas encore ce que ça va donner. *elle a touché le tissu du bout des doigts* Comme toi au début, je suppose.\n\nElle est repartie sans attendre de réponse.\n\nVous avez gardé le morceau de tissu.\nVous ne savez pas exactement pourquoi. Mais vous l'avez gardé."
+        },
+        {
+          "id": "m_07",
+          "type": "scene",
+          "personnage": "Vieil Herboriste",
+          "texte": "Le Vieil Herboriste est passé un après-midi sans prévenir.\n\nIl n'était pas malade - ou pas plus malade qu'un homme de son âge qui vit dans la paix de ce qu'il a accompli. Il s'est assis sous l'auvent de votre échoppe, a refusé le tabouret et préféré rester debout, appuyé sur son bâton, comme quelqu'un qui ne compte pas rester longtemps mais qui a quand même quelque chose à dire.\n\nIl a parlé longtemps, de façon non linéaire - du vétiver en saison sèche, d'une combinaison de plantes que sa propre maîtresse lui avait interdite sans jamais lui expliquer pourquoi et qu'il avait mis vingt ans à comprendre, d'une racine que personne d'autre que lui ne sait encore préparer correctement.\n\nIl ne savait pas vraiment pourquoi il vous disait tout ça ce jour-là.\n\n*Il s'est arrêté au milieu d'une phrase, a regardé le ciel, a hoché la tête* La connaissance cherche où aller. Elle trouve toujours.\n\nVous avez tout écrit.\n\nQuand il est parti, vous avez relu vos notes jusqu'à la nuit tombée, et vous avez réalisé qu'il venait de vous donner plusieurs années de travail."
+        },
+        {
+          "id": "m_08",
+          "type": "scene",
+          "personnage": "Gilbert",
+          "texte": "Gilbert est passé trois fois en deux mois.\n\nLa première fois, il avait un carnet neuf et un air légèrement embarrassé, comme si venir chez un apothicaire pour apprendre quelque chose allait à l'encontre d'un principe qu'il avait défendu toute sa vie. Il a posé des questions sur le kinkéliba, ses propriétés, la façon dont on détermine un dosage. Il prenait des notes avec la même application qu'il demande à ses élèves d'en prendre.\n\nLa deuxième fois, il avait des questions plus précises - sur les contre-indications, sur les effets secondaires, sur comment savoir quand ne pas utiliser une plante. Ce sont les questions de quelqu'un qui a réfléchi entre les deux visites.\n\nLa troisième fois, il est arrivé avec Moussa.\n\n*Gilbert a montré le carnet de Moussa, ouvert sur une page couverte de dessins botaniques soigneux* Il a commencé à les dessiner tout seul. Je ne lui ai rien demandé.\n\nMoussa regardait ses pieds, légèrement rouge.\n\n*Il a levé les yeux brièvement* Je voulais me souvenir à quoi elles ressemblaient. Pour pas les confondre.\n\nVous avez regardé ses dessins longuement. Ils étaient bons. Meilleurs que bons - ils montraient les détails qui comptent, ceux que seul quelqu'un qui a regardé vraiment peut reproduire.\n\nVous ne savez pas encore ce que Gilbert va faire de tout ça. Vous ne savez pas encore ce que Moussa va devenir.\n\nMais vous aimez beaucoup les questions qu'ils posent."
+        },
+        {
+          "id": "m_09",
+          "type": "narration",
+          "texte": "Il y a des jours où vous doutez.\n\nOù un remède ne fait pas ce que vous espériez et où vous restez là, après le départ du patient, face à votre table de préparation, à vous demander ce que vous auriez dû faire autrement. Ce que vous n'avez pas vu. Ce que vous n'avez pas encore appris.\n\nCes soirs-là sont longs.\n\nVous relisez vos notes. Vous regardez vos bocaux. Vous repensez aux gens qui sont passés, à ce qu'ils vous ont dit, à ce que leurs corps vous ont appris que leurs mots n'auraient pas pu transmettre.\n\nEt le lendemain matin, il y a quelqu'un derrière la porte.\n\nVous vous levez. Vous ouvrez. Vous écoutez.\n\nParce que c'est ça, le métier. Pas les jours faciles - n'importe qui peut traverser les jours faciles. Les jours difficiles, les jours d'incertitude, les jours où vous ne savez pas. Se lever quand même. Ouvrir quand même. Écouter quand même."
+        },
+        {
+          "id": "m_10",
+          "type": "narration",
+          "texte": "Vous n'êtes pas encore ce que vous pourriez devenir.\n\nVous le savez. Le Vieil Herboriste le sait aussi - il vous l'a dit à sa façon oblique, en vous donnant plus à apprendre qu'un homme normal ne pourrait en absorber, comme s'il voulait vous surcharger volontairement pour voir jusqu'où vous pouviez porter.\n\nMais vous êtes déjà quelque chose d'important dans ce village.\n\nVous êtes celui vers qui on se tourne quand le corps flanche et quand les mots manquent pour dire ce qui ne va pas. Vous êtes celui qui connaît les plantes et les gens, les deux ensemble, inséparablement - parce que vous avez compris très tôt que soigner un corps sans entendre la personne qui le porte, c'est ne soigner qu'à moitié.\n\nC'est modeste, comme bilan, sur le papier.\n\nC'est immense, dans la vie des gens qui vous ont trouvé quand ils en avaient besoin."
+        },
+        {
+          "id": "m_fin",
+          "type": "conclusion",
+          "texte": "Les grandes histoires ne commencent pas toujours par des gestes spectaculaires.\n\nElles commencent souvent par un matin ordinaire.\nUne porte qu'on ouvre.\nQuelqu'un qui attend sur le pas.\nDes mains qui savent déjà quoi faire, même quand la tête doute encore.\n\nContinuez d'ouvrir cette porte.\n\nLe reste viendra.\n\n- FIN -"
+        }
+      ]
+    },
+
+    "mauvaise_fin": {
+      "id": "mauvaise_fin",
+      "titre": "La Forêt des Esprits",
+      "conditions": "< 192 pièces",
+      "saut_temporel": "Quelques semaines plus tard",
+      "sequences": [
+        {
+          "id": "mv_01",
+          "type": "narration",
+          "texte": "Les rumeurs voyagent vite dans un village.\n\nPas comme le vent - le vent change de direction, se ravise, repart. Les rumeurs, elles, savent exactement où elles vont. Elles se glissent entre les cases au coucher du soleil, murmurent au bord du puits pendant qu'on remonte les seaux, s'installent dans les conversations du soir comme si elles y avaient toujours été.\n\nCelle-ci avait commencé par trois mots prononcés à voix basse.\n\n« Ses remèdes tuent. »\n\nTrois mots. Pas plus. Il n'en avait pas fallu davantage."
+        },
+        {
+          "id": "mv_02",
+          "type": "narration",
+          "texte": "Ce n'était pas tout à fait vrai.\n\nMais dans un village, la nuance ne voyage pas aussi vite que l'accusation.\n\nDeux familles avaient perdu quelqu'un. Des maladies trop avancées, des corps qui avaient attendu trop longtemps avant d'être soignés - des histoires qui commençaient bien avant votre intervention. Mais les morts coïncidaient avec vos soins. Et une coïncidence vécue de l'intérieur, quand on porte le deuil et qu'on cherche quelqu'un à qui en vouloir, ressemble beaucoup à une causalité.\n\nLa douleur a besoin d'une adresse.\n\nVous étiez la plus proche."
+        },
+        {
+          "id": "mv_03",
+          "type": "scene",
+          "personnage": "Kofi",
+          "texte": "Kofi avait convoqué une réunion sous le fromager.\n\nVous n'aviez pas été invité - mais dans un village, l'absence d'une invitation est elle-même un message. Vous l'aviez entendue depuis votre case, les voix qui montaient et descendaient, le ton grave et continu de Kofi, et d'autres voix chargées de quelque chose que vous n'aviez jamais entendu diriger vers vous auparavant.\n\nLa réunion avait duré longtemps.\n\nTrop longtemps pour être une simple discussion. Puis le silence qui avait suivi, compact et sans bord, avait duré encore plus longtemps.\n\nLe lendemain à l'aube, Kofi était venu seul. Il s'était assis devant votre porte sans frapper et il avait attendu que vous sortiez. Quand vous l'aviez vu, ni lui ni vous n'avez dit bonjour.\n\n*Il pose ses mains à plat sur ses genoux - ce geste lourd et délibéré de quelqu'un qui a pesé chaque mot avant d'ouvrir la bouche* Le conseil a tranché. Ce soir, avant le coucher du soleil, tu rassembleras ce que tu peux porter. Demain à l'aube tu prendras le chemin du nord - celui qui longe la rivière morte - jusqu'à la lisière de la forêt de Koundara. Tu y entreras. *une pause* Tu ne te retourneras pas.\n\n*Sa voix reste égale, sans cruauté et sans tendresse*\n\nC'est la forêt des esprits. Personne n'a le droit d'y entrer. Personne n'a le droit d'en ressortir. Ce qui se passe à l'intérieur n'appartient plus aux hommes. *il lève les yeux vers vous pour la première et seule fois* C'est là que vont ceux que le village ne peut plus garder.\n\nIl s'est levé.\n\nIl est parti.\n\nIl ne s'est pas retourné."
+        },
+        {
+          "id": "mv_04",
+          "type": "narration",
+          "texte": "Cette nuit-là, dans votre case, vous ne préparez rien.\n\nVous regardez vos bocaux, vos mortiers, vos feuilles séchées qui pendent aux chevrons, les sachets rangés par propriétés, les notes griffonnées sur les marges des feuilles que le Vieil Herboriste vous a laissées. Vous regardez tout ça longtemps, dans la lumière de votre lampe à huile, et vous essayez de comprendre comment on arrive là - comment on part d'une intention sincère et on aboutit à une nuit comme celle-là.\n\nVous ne trouvez pas de réponse simple.\n\nLa vérité est probablement inconfortable : vous n'étiez pas encore assez prêt pour les responsabilités que vous avez acceptées. Pas assez prêt ne signifie pas mauvais. Ça signifie simplement que certains apprentissages coûtent plus cher qu'on ne le sait quand on commence, et que ce sont rarement ceux qui apprennent qui paient le prix.\n\nC'est une pensée difficile à tenir sans la lâcher.\n\nVous la tenez quand même. Toute la nuit."
+        },
+        {
+          "id": "mv_05",
+          "type": "narration",
+          "texte": "La forêt de Koundara.\n\nVous en aviez entendu parler depuis l'enfance, dans la façon particulière dont on parle des choses qu'on ne comprend pas et qu'on ne veut pas comprendre - avec cette précaution superstitieuse qui consiste à ne jamais prononcer le nom trop fort, trop souvent.\n\nUne forêt dense au nord du territoire, derrière la rivière que personne n'appelait par son nom depuis si longtemps que son vrai nom avait fini par se perdre. On l'appelait la rivière morte parce qu'elle s'était asséchée un soir sans raison connue, plusieurs générations plus tôt, et n'avait jamais repris.\n\nLes anciens disaient que la forêt appartenait aux esprits de ceux qui étaient partis sans être en paix. Que ses arbres avaient une mémoire plus longue que celle des hommes. Que la loi était simple et absolue depuis le commencement du village :\n\nPersonne n'entre dans la forêt de Koundara.\nPersonne.\n\nCeux qu'on y envoie n'en reviennent pas.\nC'est ainsi que ça a toujours été.\nC'est ainsi que ça sera toujours."
+        },
+        {
+          "id": "mv_06",
+          "type": "narration",
+          "texte": "Vous partez à l'aube, comme ordonné.\n\nLe village dort encore - ou fait semblant. Vous passez devant votre échoppe fermée, devant la table de préparation qu'on vous a demandé de laisser. Vos mortiers, vos bocaux, vos feuilles séchées. Tout est resté là, comme une vie qu'on abandonne à la porte.\n\nVous n'avez pris que vos vêtements et une gourde d'eau.\n\nEt sans savoir vraiment pourquoi - un geste qui vient des mains avant de venir de la tête - quelques feuilles de kinkéliba glissées dans votre poche au dernier moment. Les premières feuilles que vous ayez jamais préparées. Un réflexe. Les mains qui font ce qu'elles ont appris à faire, même quand tout le reste s'arrête.\n\nVous marchez sans vous retourner.\n\nDerrière vous, le village se lève lentement dans la lumière froide de l'aube. Les premières volutes de fumée des feux qui s'allument. Les premières voix des femmes au puits. La vie ordinaire qui reprend, comme elle reprend toujours, indifférente à ce qu'elle perd."
+        },
+        {
+          "id": "mv_07",
+          "type": "narration",
+          "texte": "Le chemin du nord est réel - une piste de terre rouge entre des acacias dont les branches se rejoignent par endroits et font un tunnel d'épines.\n\nLa rivière morte aussi. Son lit est blanc, pâle, les pierres rondes et lisses comme si l'eau les avait encore travaillées hier, comme si elle venait juste de partir et qu'elle pouvait revenir à tout moment. Traverser ce lit à pied, de pierre en pierre, en équilibre, dans le silence de l'aube - c'est une des choses les plus étranges que vous ayez jamais faites.\n\nDerrière, la forêt.\n\nDe loin, elle ressemble à toutes les forêts. Dense, sombre à la base, les cimes qui se rejoignent et ferment le ciel. Mais en approchant, quelque chose change dans l'air, progressivement - une pression qui augmente sans qu'on sache d'où elle vient. Pas de vent. Pas de bruit d'oiseaux. Pas d'insectes.\n\nJuste un silence qui a une texture, une densité, qui appuie doucement sur les tympans comme de l'eau profonde.\n\nVous entrez.\n\nVous ne vous retournez pas."
+        },
+        {
+          "id": "mv_08",
+          "type": "narration",
+          "texte": "Sous les arbres, la lumière change de nature.\n\nElle ne tombe plus en rayons - elle filtre, verte et oblique, comme à travers plusieurs mètres d'eau. Le sol est recouvert de mousse épaisse et de feuilles anciennes qui absorbent le bruit de vos pas. Vous marchez et vous n'entendez pas marcher. C'est une sensation profondément déstabilisante - comme si votre propre corps ne confirmait plus votre présence dans le monde. Comme si vous étiez en train de devenir quelque chose d'autre, lentement, sans que vous puissiez désigner le moment exact où ça commence.\n\nLes arbres sont immenses. Des fromagers centenaires dont les racines émergent du sol en arches assez hautes pour passer dessous sans se courber. Des lianes qui descendent des cimes en rideaux silencieux. Des troncs si larges qu'on ne voit pas leur autre côté.\n\nEt sur tout - sur les troncs, sur les pierres, dans les creux d'écorce, aux pieds des racines - des plantes que vous n'avez jamais vues.\n\nPas une, pas deux. Des dizaines. Des centaines peut-être.\n\nToutes inconnues. Toutes différentes. Toutes là, dans ce silence, immobiles et patientes comme des choses qui attendaient depuis très longtemps."
+        },
+        {
+          "id": "mv_09",
+          "type": "narration",
+          "texte": "Vous marchez longtemps.\n\nVous perdez le sens du temps - pas brutalement, mais par couches, comme on s'endort sans s'en rendre compte. La lumière ne change pas. Le silence ne change pas. Vos mains continuent malgré tout - elles touchent les feuilles inconnues, sentent les écorces, cherchent à reconnaître quelque chose dans tout ce qui ne ressemble à rien de connu.\n\nVos mains font ce qu'elles ont appris à faire.\n\nMême ici.\n\nSurtout ici.\n\nComme si c'était tout ce qui restait de vous - ces gestes appris, cette curiosité, cette façon de vouloir comprendre ce qu'on touche."
+        },
+        {
+          "id": "mv_10",
+          "type": "narration",
+          "texte": "Au bout d'un moment que vous ne pouvez plus mesurer, vous vous asseyez contre un tronc immense.\n\nVous sortez les feuilles de kinkéliba de votre poche.\n\nVous les tenez dans vos paumes ouvertes et vous les regardez longuement. Leur texture légèrement rugueuse. Leur odeur végétale et légèrement amère. Tout ce que vous savez faire avec elles - les préparer, les doser, les tendre à quelqu'un qui souffre.\n\nDans cette forêt où tout est inconnu, ces feuilles sont la seule chose familière. La seule preuve tangible de ce que vous saviez faire, de ce que vous pouviez faire, de ce que vous auriez pu faire mieux.\n\nVous les gardez serrées dans la main.\n\nVous fermez les yeux.\n\nLa forêt respire autour de vous - ou peut-être que c'est vous qui respirez enfin, pour la première fois depuis longtemps, sans avoir à penser à ce qui vient après."
+        },
+        {
+          "id": "mv_11",
+          "type": "scene",
+          "personnage": "Nafi et Kadiatou",
+          "texte": "Ce matin-là, au bord de la rivière morte, Kadiatou tient la main de sa fille Nafi.\n\nElles sont venues jusqu'ici - pas pour entrer, jamais pour entrer, personne n'entre - mais pour regarder. La lisière. Les premiers arbres. Le silence qui commence là où finit le chemin.\n\nNafi a huit ans. Elle se souvient de la fièvre, du froid qui brûlait, de sa mère qui lui tenait le front dans le noir. Elle se souvient aussi du remède, du goût amer, et de la façon dont la chaleur avait quitté son corps progressivement, comme une marée qui se retire.\n\n*Elle regarde la forêt longuement, sa petite main serrée dans celle de sa mère*\n\n- Maman. Est-ce qu'il va survivre ?\n\n*Kadiatou ne répond pas tout de suite. Elle regarde les arbres à la lisière - immenses, immobiles, plus vieux que le village, plus vieux que tout ce qu'elles connaissent.*\n\n*Elle serre un peu plus fort la main de sa fille.*\n\n- Les esprits décideront.\n\n*Un long silence.*\n\n*Nafi hoche la tête lentement, comme quelqu'un qui comprend quelque chose pour la première fois - pas avec les mots, mais avec autre chose, quelque chose de plus profond que les mots.*\n\nElles restent là encore un moment, toutes les deux, à regarder la forêt qui ne dit rien.\n\nPuis elles rentrent au village, main dans la main, sans se retourner."
+        },
+        {
+          "id": "mv_12",
+          "type": "narration",
+          "texte": "On ne sait pas ce qui s'est passé dans la forêt de Koundara.\n\nOn ne saura jamais.\n\nC'est la règle de cet endroit - ce qui s'y passe n'appartient plus aux hommes. Ceux qui y sont entrés n'en sont pas ressortis. Pas un seul, dans toute la mémoire du village. Pas un seul dans les histoires que les anciens se transmettent depuis des générations.\n\nCertains disent que les esprits gardent ceux qui ont encore quelque chose à apprendre.\nCertains disent qu'ils gardent ceux qui n'ont plus rien à enseigner.\nCertains disent qu'ils rendent les uns et absorbent les autres, et que personne ne sait d'avance dans quelle catégorie il entre.\n\nLe village ne sait pas.\nNafi ne sait pas.\nKadiatou ne sait pas.\n\nLa forêt, elle, ne parle pas."
+        },
+        {
+          "id": "mv_13",
+          "type": "scene",
+          "personnage": "Kofi",
+          "texte": "Sous le fromager, Kofi s'assoit seul ce soir-là.\n\nIl n'a convoqué personne. Il ne veut pas parler. Il veut juste s'asseoir là, comme il s'assoit toujours quand le poids du village pèse trop pour être porté debout, et laisser la nuit venir.\n\n*Il regarde ses mains à plat sur ses genoux - ce geste qu'il a toujours, ce geste de quelqu'un qui veut s'assurer que ses mains sont encore là, encore siennes.*\n\nIl pense à la case vide. Aux bocaux laissés sur la table. Aux feuilles séchées que personne ne sait plus préparer. Il pense à ce que le village vient de perdre en même temps que ce qu'il vient de punir, et à comment ces deux choses n'auraient pas dû être la même chose mais le sont devenues.\n\n*Il lève les yeux vers le fromager au-dessus de lui - ses racines massives, son tronc plus vieux que la mémoire du village, ses branches qui tiennent le ciel.*\n\nLa forêt a décidé, il dit tout bas. Ou elle décidera.\n\n*Personne ne répond.*\n\n*Le fromager non plus.*\n\n*Le fromager attend, comme il a toujours attendu, comme il attendra encore longtemps après que tout le monde ici sera parti.*"
+        },
+        {
+          "id": "mv_fin",
+          "type": "conclusion",
+          "texte": "Dans votre paume fermée, quelque part dans le noir sous les arbres : les feuilles de kinkéliba.\n\nDans la forêt : le silence.\n\nAu bord de la rivière morte, les empreintes de deux paires de pieds - une grande, une petite - qui sont venues jusqu'à la lisière et se sont arrêtées là.\n\nEntre tout ça, suspendue dans l'air comme une question sans réponse :\n\nLa voix d'une enfant de huit ans.\n\n« Maman. Est-ce qu'il va survivre ? »\n\nEt la voix de sa mère.\n\n« Les esprits décideront. »\n\nLes plantes attendront.\nElles ont toujours plus de patience que les hommes.\n\n- FIN -"
+        }
+      ]
+    }
+
+  }
+}
